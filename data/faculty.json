@@ -373,6 +373,105 @@
     "specialization": "Structural Engineering",
     "email": "rkriteshjayantraut@gmail.com",
     "image": "assets/faculty/civil/ritesh-raut.jpg"
+  },
+  {
+    "id": 35,
+    "name": "Prof. Ajay D. Nanure",
+    "department": "Electronics & Telecommunication",
+    "designation": "Assistant Professor",
+    "qualification": "M. Tech. (Electronic Engineering), B.E. (Electronics Engg.)",
+    "experience": "14 Years",
+    "specialization": "VLSI Design",
+    "email": "ajay.nanure@gmail.com",
+    "image": "assets/faculty/entc/ajay-nanure.jpg"
+  },
+  {
+    "id": 36,
+    "name": "Prof. Supriya Sanjay Dudhe",
+    "department": "Electronics & Telecommunication",
+    "designation": "Assistant Professor",
+    "qualification": "M.E. (ENTC)",
+    "experience": "1 Year",
+    "specialization": "EDC",
+    "email": "Supriya2dudhe@gmail.com",
+    "image": "assets/faculty/entc/supriya-dudhe.jpg"
+  },
+  {
+    "id": 37,
+    "name": "Prof. Manju V. Mohale",
+    "department": "Electronics & Telecommunication",
+    "designation": "Assistant Professor",
+    "qualification": "M.E. (DIGITALELECTRONICS)",
+    "experience": "5 Years",
+    "specialization": "Electronics and Telecommunication Engineering",
+    "email": "N/A",
+    "image": "assets/faculty/entc/manju-mohale.jpg"
+  },
+  {
+    "id": 38,
+    "name": "Prof. Shrikant D. Kale",
+    "department": "Electronics & Telecommunication",
+    "designation": "Assistant Professor",
+    "qualification": "Ph. D. Pursuing, M.E. (Digital Electronics) B.E. (E&TC Engg.)",
+    "experience": "13 Years",
+    "specialization": "Image Processing",
+    "email": "jcet.sdkale@gmail.com",
+    "image": "assets/faculty/entc/shrikant-kale.jpg"
+  },
+  {
+    "id": 39,
+    "name": "Prof. Prachi R. Patil",
+    "department": "Electronics & Telecommunication",
+    "designation": "Assistant Professor",
+    "qualification": "Ph.D. (Pursuing), M.E. (WCC), M.E. (E&TC), B.E. (E&TC Engg.)",
+    "experience": "8 Years",
+    "specialization": "Wireless Communication",
+    "email": "pracheeppatil27@gmail.com",
+    "image": "assets/faculty/entc/prachi-patil.jpg"
+  },
+  {
+    "id": 40,
+    "name": "Prof. Akash R. Dudhe",
+    "department": "Electronics & Telecommunication",
+    "designation": "Assistant Professor",
+    "qualification": "Ph. D. Pursuing, M.E. (Digital Electronics) B.E. (E&TC Engg.)",
+    "experience": "14 Years",
+    "specialization": "Digital Electronics",
+    "email": "jcet.ardudhe1@gmail.com",
+    "image": "assets/faculty/entc/akash-dudhe.jpg"
+  },
+  {
+    "id": 41,
+    "name": "Prof. Dhanashree B. Pohare",
+    "department": "Electronics & Telecommunication",
+    "designation": "Assistant Professor",
+    "qualification": "M.E. (VLSI & Embedded System), B.E. (Instrumentation)",
+    "experience": "17 Years",
+    "specialization": "Signal Processing",
+    "email": "dhanashree.pohare@jcoet.ac.in",
+    "image": "assets/faculty/entc/dhanashree-pohare.jpg"
+  },
+  {
+    "id": 42,
+    "name": "Prof. Vinod R. Thakare",
+    "department": "Electronics & Telecommunication",
+    "designation": "Assistant Professor",
+    "qualification": "Ph. D. (Pursuing), M. Tech. (Electronic Engineering)",
+    "experience": "18 Years",
+    "specialization": "Communication Network",
+    "email": "thakare.vinod@gmail.com",
+    "image": "assets/faculty/entc/vinod-thakare.jpg"
+  },
+  {
+    "id": 43,
+    "name": "Dr. Shivaji R. Rathod",
+    "department": "Electronics & Telecommunication",
+    "designation": "Assistant Professor",
+    "qualification": "Ph.D. (Wireless Comm.), M. Tech. (VLSI System Design)",
+    "experience": "14 Years",
+    "specialization": "Wireless Communication",
+    "email": "shivaji147@gmail.com",
+    "image": "assets/faculty/entc/shivaji-rathod.jpg"
   }
 ]
 }

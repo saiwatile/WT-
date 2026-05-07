@@ -2,7 +2,7 @@
 
 ## ✅ Integration Complete
 
-Successfully integrated **34 faculty members** across **3 departments** into the unified faculty management system.
+Successfully integrated **43 faculty members** across **4 departments** into the unified faculty management system.
 
 ---
 
@@ -13,14 +13,15 @@ Successfully integrated **34 faculty members** across **3 departments** into the
 | Computer Engineering | 16 | 1-16 | ✅ Complete |
 | Electrical Engineering | 10 | 17-26 | ✅ Complete |
 | Civil Engineering | 8 | 27-34 | ✅ Complete |
-| **TOTAL** | **34** | **1-34** | ✅ **Ready** |
+| Electronics & Telecommunication | 9 | 35-43 | ✅ Complete |
+| **TOTAL** | **43** | **1-43** | ✅ **Ready** |
 
 ---
 
 ## 📁 System Components
 
 ### ✅ Core Files
-- `data/faculty.json` - Unified faculty database (34 entries)
+- `data/faculty.json` - Unified faculty database (43 entries)
 - `js/professional.js` - Faculty rendering & filtering logic
 - `academics.html` - Faculty display page with search & filters
 
@@ -28,11 +29,13 @@ Successfully integrated **34 faculty members** across **3 departments** into the
 - `assets/faculty/computer/` - 16 images needed
 - `assets/faculty/electrical/` - 10 images needed  
 - `assets/faculty/civil/` - 8 images needed
+- `assets/faculty/entc/` - 9 images needed
 
 ### ✅ Documentation
 - `assets/faculty/computer/README.md`
 - `assets/faculty/electrical/README.md`
 - `assets/faculty/civil/README.md`
+- `assets/faculty/entc/README.md`
 
 ### ✅ Tools
 - `extract_faculty_images.py` - Automated image extraction script
@@ -81,6 +84,7 @@ Successfully integrated **34 faculty members** across **3 departments** into the
    pip install PyMuPDF Pillow
    python extract_faculty_images.py "Electrical Dept.pdf" electrical
    python extract_faculty_images.py "Civil Dept.pdf" civil
+   python extract_faculty_images.py "Electronics Dept.pdf" entc
    ```
 
 2. **Rename Images**
@@ -172,6 +176,17 @@ Successfully integrated **34 faculty members** across **3 departments** into the
 - Prof. Vikas R. Bankar
 - Prof. Ritesh J. Raut
 
+### Electronics & Telecommunication (9)
+- Prof. Ajay D. Nanure
+- Prof. Supriya Sanjay Dudhe
+- Prof. Manju V. Mohale
+- Prof. Shrikant D. Kale
+- Prof. Prachi R. Patil
+- Prof. Akash R. Dudhe
+- Prof. Dhanashree B. Pohare
+- Prof. Vinod R. Thakare
+- Dr. Shivaji R. Rathod
+
 ---
 
 ## 🚀 How to Use
@@ -239,8 +254,8 @@ python extract_faculty_images.py "Department.pdf" department_name
 
 ## 🎉 Success Metrics
 
-- ✅ 34 faculty members integrated
-- ✅ 3 departments active
+- ✅ 43 faculty members integrated
+- ✅ 4 departments active
 - ✅ Unified data structure
 - ✅ Search & filter system working
 - ✅ Responsive design implemented
