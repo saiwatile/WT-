@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty Test - Simple</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="css/faculty.css">
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            padding: 40px;
+            background: #f3f4f6;
+        }
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        h1 {
+            text-align: center;
+            color: #0f766e;
+            margin-bottom: 40px;
+        }
+        .status {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .status-item {
+            padding: 8px 0;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .status-icon {
+            width: 24px;
+            height: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .success { color: #059669; }
+        .error { color: #dc2626; }
+        .loading { color: #f59e0b; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1><i class="fa-solid fa-users"></i> Faculty System Test</h1>
+        
+        <div class="status">
+            <h2 style="margin-top: 0;">System Status</h2>
+            <div id="status-log"></div>
+        </div>
+        
+        <div style="margin-bottom: 20px; display: flex; gap: 16px; flex-wrap: wrap; justify-content: center;">
+            <input type="text" id="faculty-search" class="faculty-search" placeholder="Search faculty...">
+            <select id="department-filter" class="department-filter">
+                <option value="">All Departments</option>
+                <option value="Computer Engineering">Computer Engineering</option>
+                <option value="Electrical Engineering">Electrical Engineering</option>
+                <option value="Civil Engineering">Civil Engineering</option>
+                <option value="Electronics & Telecommunication">Electronics & Telecommunication</option>
+            </select>
+        </div>
+        
+        <div id="faculty-grid"></div>
+    </div>
+    
+    <script src="js/faculty-direct.js"></script>
+    <script>
+        // Status logging
+        const statusLog = document.getElementById('status-log');
+        
+        function addStatus(message, type = 'loading') {
+            const div = document.createElement('div');
+            div.className = 'status-item';
+            div.innerHTML = `
+                <div class="status-icon ${type}">
+                    ${type === 'success' ? '<i class="fa-solid fa-check-circle"></i>' : 
+                      type === 'error' ? '<i class="fa-solid fa-times-circle"></i>' : 
+                      '<i class="fa-solid fa-spinner fa-spin"></i>'}
+                </div>
+                <span>${message}</span>
+            `;
+            statusLog.appendChild(div);
+        }
+        
+        addStatus('Initializing faculty system...', 'loading');
+        
+        // Monitor console logs
+        const originalLog = console.log;
+        console.log = function(...args) {
+            originalLog.apply(console, args);
+            const message = args.join(' ');
+            
+            if (message.includes('🟢')) {
+                addStatus(message.replace('🟢 Faculty Direct: ', ''), 'success');
+            } else if (message.includes('🔴')) {
+                addStatus(message.replace('🔴 Faculty Direct: ', ''), 'error');
+            } else if (message.includes('✅')) {
+                addStatus(message.replace('✅ Faculty Direct: ', ''), 'success');
+            }
+        };
+        
+        // Check after 2 seconds
+        setTimeout(() => {
+            const grid = document.getElementById('faculty-grid');
+            const cardCount = grid.querySelectorAll('.faculty-card').length;
+            
+            if (cardCount > 0) {
+                addStatus(`Successfully rendered ${cardCount} faculty cards!`, 'success');
+            } else {
+                addStatus('No faculty cards rendered - check console for errors', 'error');
+            }
+        }, 2000);
+    </script>
+</body>
+</html>
