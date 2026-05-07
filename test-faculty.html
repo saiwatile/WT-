@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty Test</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        .faculty-card { border: 1px solid #ccc; padding: 15px; margin: 10px 0; border-radius: 8px; }
+        .success { color: green; font-weight: bold; }
+        .error { color: red; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>Faculty System Test</h1>
+    <div id="status">Loading...</div>
+    <div id="faculty-count"></div>
+    <div id="faculty-list"></div>
+
+    <script>
+        async function testFacultySystem() {
+            const statusEl = document.getElementById('status');
+            const countEl = document.getElementById('faculty-count');
+            const listEl = document.getElementById('faculty-list');
+
+            try {
+                console.log('Fetching faculty data...');
+                const response = await fetch('data/faculty.json');
+                
+                if (!response.ok) {
+                    throw new Error(`HTTP ${response.status}: ${response.statusText}`);
+                }
+                
+                const data = await response.json();
+                console.log('Raw data:', data);
+                
+                const faculty = data.faculty || [];
+                console.log('Faculty array:', faculty);
+                console.log('Faculty count:', faculty.length);
+                
+                statusEl.innerHTML = '<span class="success">✅ Faculty data loaded successfully!</span>';
+                countEl.innerHTML = `<p><strong>Total Faculty:</strong> ${faculty.length}</p>`;
+                
+                // Group by department
+                const byDept = {};
+                faculty.forEach(f => {
+                    if (!byDept[f.department]) byDept[f.department] = [];
+                    byDept[f.department].push(f);
+                });
+                
+                let html = '<h2>Faculty by Department:</h2>';
+                for (const [dept, members] of Object.entries(byDept)) {
+                    html += `<h3>${dept} (${members.length})</h3>`;
+                    members.forEach(f => {
+                        html += `
+                            <div class="faculty-card">
+                                <strong>${f.name}</strong><br>
+                                ${f.designation}<br>
+                                ${f.qualification}<br>
+                                Email: ${f.email}
+                            </div>
+                        `;
+                    });
+                }
+                
+                listEl.innerHTML = html;
+                
+            } catch (error) {
+                console.error('Error:', error);
+                statusEl.innerHTML = `<span class="error">❌ Error: ${error.message}</span>`;
+            }
+        }
+
+        testFacultySystem();
+    </script>
+</body>
+</html>
