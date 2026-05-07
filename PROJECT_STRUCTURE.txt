@@ -1,0 +1,66 @@
+JCOET Website - Clean Project Structure
+========================================
+
+Root Files:
+- index.html              (Homepage)
+- about.html              (About page)
+- academics.html          (Academics with faculty system)
+- placements.html         (Placements page)
+- admissions.html         (Admissions page)
+- fra.html                (FRA page)
+- department-computer.html (Computer department page)
+- extract_faculty_images.py (Image extraction tool - optional)
+
+Directories:
+├── css/
+│   ├── professional.css           (Main styles)
+│   └── premium-enhancements.css   (Premium UI styles)
+│
+├── js/
+│   ├── professional.js            (Main functionality)
+│   ├── premium-animations.js      (Premium animations)
+│   ├── chatbot.js                 (Chatbot functionality)
+│   ├── search.js                  (Search functionality)
+│   ├── site.js                    (Site utilities)
+│   └── main.js                    (Additional utilities)
+│
+├── data/
+│   ├── faculty.json               (All 43 faculty members)
+│   ├── faculty-computer.json      (Computer dept backup)
+│   └── placements.json            (Placement data)
+│
+├── includes/
+│   ├── header.html                (Reusable header)
+│   └── footer.html                (Reusable footer)
+│
+├── assets/
+│   ├── Logo.png
+│   ├── Logo.svg
+│   ├── Founder.jpg
+│   ├── Brochure.pdf
+│   ├── JCOET VIdeo.mp4
+│   ├── civil_engineering_blueprints.png
+│   ├── computer_engineering_htmlcode.png
+│   ├── department_icon.svg
+│   ├── dept_icon.svg
+│   ├── jcoet_logo.svg
+│   ├── student_avatar.svg
+│   └── faculty/
+│       ├── computer/    (16 faculty images)
+│       ├── electrical/  (10 faculty images)
+│       ├── civil/       (8 faculty images)
+│       └── entc/        (9 faculty images)
+│
+└── .git/                (Git repository)
+
+Total Essential Files:
+- 7 HTML pages
+- 2 CSS files
+- 6 JavaScript files
+- 3 JSON data files
+- 2 Component files (header/footer)
+- Assets (images, videos, PDFs)
+- 1 Python tool (optional)
+
+All documentation and backup files removed.
+Project is now clean and production-ready.
