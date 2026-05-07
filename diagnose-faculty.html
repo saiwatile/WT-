@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty System Diagnostic</title>
+    <style>
+        body { font-family: monospace; padding: 20px; background: #1a1a1a; color: #00ff00; }
+        .log { margin: 5px 0; padding: 5px; background: #000; border-left: 3px solid #00ff00; }
+        .error { border-left-color: #ff0000; color: #ff0000; }
+        .success { border-left-color: #00ff00; color: #00ff00; }
+        .info { border-left-color: #ffff00; color: #ffff00; }
+        h1 { color: #00ff00; }
+        pre { background: #000; padding: 10px; overflow-x: auto; }
+    </style>
+</head>
+<body>
+    <h1>🔍 Faculty System Diagnostic</h1>
+    <div id="logs"></div>
+
+    <script>
+        const logsEl = document.getElementById('logs');
+        
+        function log(message, type = 'info') {
+            const div = document.createElement('div');
+            div.className = `log ${type}`;
+            div.textContent = `[${new Date().toLocaleTimeString()}] ${message}`;
+            logsEl.appendChild(div);
+            console.log(message);
+        }
+
+        async function diagnose() {
+            log('Starting diagnostic...', 'info');
+            
+            // Test 1: Fetch faculty.json
+            try {
+                log('Test 1: Fetching data/faculty.json...', 'info');
+                const response = await fetch('data/faculty.json');
+                log(`Response status: ${response.status} ${response.statusText}`, response.ok ? 'success' : 'error');
+                
+                if (!response.ok) {
+                    log('FAILED: Cannot fetch faculty.json', 'error');
+                    return;
+                }
+                
+                const text = await response.text();
+                log(`Response size: ${text.length} bytes`, 'success');
+                
+                // Test 2: Parse JSON
+                log('Test 2: Parsing JSON...', 'info');
+                const data = JSON.parse(text);
+                log('JSON parsed successfully', 'success');
+                
+                // Test 3: Check structure
+                log('Test 3: Checking data structure...', 'info');
+                log(`Has "faculty" property: ${!!data.faculty}`, data.faculty ? 'success' : 'error');
+                
+                if (!data.faculty) {
+                    log('FAILED: No "faculty" property in JSON', 'error');
+                    log('JSON keys: ' + Object.keys(data).join(', '), 'info');
+                    return;
+                }
+                
+                log(`Faculty array length: ${data.faculty.length}`, 'success');
+                
+                // Test 4: Show sample faculty
+                log('Test 4: Sample faculty data...', 'info');
+                const sample = data.faculty[0];
+                log('First faculty member:', 'info');
+                const pre = document.createElement('pre');
+                pre.textContent = JSON.stringify(sample, null, 2);
+                logsEl.appendChild(pre);
+                
+                // Test 5: Count by department
+                log('Test 5: Faculty by department...', 'info');
+                const byDept = {};
+                data.faculty.forEach(f => {
+                    byDept[f.department] = (byDept[f.department] || 0) + 1;
+                });
+                
+                for (const [dept, count] of Object.entries(byDept)) {
+                    log(`  ${dept}: ${count} faculty`, 'success');
+                }
+                
+                // Test 6: Check if professional.js loads
+                log('Test 6: Checking if professional.js is loaded...', 'info');
+                if (window.JCOET) {
+                    log('window.JCOET exists', 'success');
+                    if (window.JCOET.FacultyManager) {
+                        log('window.JCOET.FacultyManager exists', 'success');
+                    } else {
+                        log('window.JCOET.FacultyManager NOT FOUND', 'error');
+                    }
+                } else {
+                    log('window.JCOET NOT FOUND - professional.js not loaded', 'error');
+                }
+                
+                log('='.repeat(50), 'info');
+                log('DIAGNOSTIC COMPLETE', 'success');
+                log('Faculty data is valid and accessible', 'success');
+                
+            } catch (error) {
+                log(`ERROR: ${error.message}`, 'error');
+                log(`Stack: ${error.stack}`, 'error');
+            }
+        }
+
+        diagnose();
+    </script>
+</body>
+</html>

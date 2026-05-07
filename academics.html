@@ -21,6 +21,7 @@
     <!-- Professional Stylesheet -->
     <link rel="stylesheet" href="css/professional.css">
     <link rel="stylesheet" href="css/premium-enhancements.css">
+    <link rel="stylesheet" href="css/faculty.css">
 </head>
 <body>
     
@@ -318,6 +319,7 @@
     <!-- Scripts -->
     <script src="js/professional.js"></script>
     <script src="js/premium-animations.js"></script>
+    <script src="js/faculty-direct.js"></script>
     <script>
         // Load header and footer components
         fetch('includes/header.html')
@@ -335,11 +337,6 @@
             .then(data => {
                 document.getElementById('footer-placeholder').innerHTML = data;
             });
-        
-        // Initialize faculty management system
-        if (window.JCOET && window.JCOET.FacultyManager) {
-            window.JCOET.FacultyManager.init();
-        }
         
         // Render departments
         const departmentsData = [
