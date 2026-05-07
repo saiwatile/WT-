@@ -175,6 +175,204 @@
     "specialization": "Data Structure, Operating System",
     "email": "jaiswalaarti8381@gmail.com",
     "image": "assets/faculty/computer/aarti-jaiswal.jpg"
+  },
+  {
+    "id": 17,
+    "name": "Dr. Vijay G. Neve",
+    "department": "Electrical Engineering",
+    "designation": "Professor, C.O.E. & Head of Department",
+    "qualification": "Ph.D. (Electrical Engineering), M.E. (Electrical Power System), B.E. (Electrical Electronics & Power Engineering)",
+    "experience": "23+ Years",
+    "specialization": "Electrical Engineering, Power System, Power Quality",
+    "email": "vijayneve139@gmail.com",
+    "image": "assets/faculty/electrical/vijay-neve.jpg"
+  },
+  {
+    "id": 18,
+    "name": "Mr. Manoj P. Chokande",
+    "department": "Electrical Engineering",
+    "designation": "Assistant Professor",
+    "qualification": "M.E. EPS",
+    "experience": "4.5 Years",
+    "specialization": "Electrical Power System",
+    "email": "manoj143chokhande@gmail.com",
+    "image": "assets/faculty/electrical/manoj-chokande.jpg"
+  },
+  {
+    "id": 19,
+    "name": "Prof. Manjusha D. Hedau",
+    "department": "Electrical Engineering",
+    "designation": "Assistant Professor",
+    "qualification": "M.Tech (PEPS)",
+    "experience": "9 Years",
+    "specialization": "Electrical Machines",
+    "email": "manjushahedau@gmail.com",
+    "image": "assets/faculty/electrical/manjusha-hedau.jpg"
+  },
+  {
+    "id": 20,
+    "name": "Prof. Bhagyashri D. Sulbhewar",
+    "department": "Electrical Engineering",
+    "designation": "Assistant Professor",
+    "qualification": "M.Tech (Power Electronics & Power System)",
+    "experience": "3 Years",
+    "specialization": "Electrical Power System",
+    "email": "sulbhewarbhagyashri@gmail.com",
+    "image": "assets/faculty/electrical/bhagyashri-sulbhewar.jpg"
+  },
+  {
+    "id": 21,
+    "name": "Prof. Sneha K. Khodke",
+    "department": "Electrical Engineering",
+    "designation": "Assistant Professor",
+    "qualification": "M.E. (Electrical Power System)",
+    "experience": "1 Year",
+    "specialization": "Electrical Power System",
+    "email": "khodkesneha25@gmail.com",
+    "image": "assets/faculty/electrical/sneha-khodke.jpg"
+  },
+  {
+    "id": 22,
+    "name": "Prof. Pravin S. Wankhade",
+    "department": "Electrical Engineering",
+    "designation": "Assistant Professor",
+    "qualification": "Ph.D Pursuing, M.E. (Electrical Power System), B.E. (Electrical Engineering)",
+    "experience": "10 Years",
+    "specialization": "Electrical Power System, Power Electronics",
+    "email": "pravinwankhade512@gmail.com",
+    "image": "assets/faculty/electrical/pravin-wankhade.jpg"
+  },
+  {
+    "id": 23,
+    "name": "Prof. Priyanka H. Kadam",
+    "department": "Electrical Engineering",
+    "designation": "Assistant Professor",
+    "qualification": "M.Tech (PEPS), B.E. (Electrical Engineering)",
+    "experience": "10 Years",
+    "specialization": "Power System",
+    "email": "priyahkadam@gmail.com",
+    "image": "assets/faculty/electrical/priyanka-kadam.jpg"
+  },
+  {
+    "id": 24,
+    "name": "Prof. Dipak P. Charde",
+    "department": "Electrical Engineering",
+    "designation": "Assistant Professor",
+    "qualification": "M.Tech (Electrical Power System), B.E. (Electronics and Power)",
+    "experience": "9.3 Years",
+    "specialization": "Electrical Power System",
+    "email": "dipakcharde92@gmail.com",
+    "image": "assets/faculty/electrical/dipak-charde.jpg"
+  },
+  {
+    "id": 25,
+    "name": "Prof. Ekeshwari A. Rangari",
+    "department": "Electrical Engineering",
+    "designation": "Assistant Professor",
+    "qualification": "M.E. (EXTC Engg.), B.E. (EXTC Engg.), D.E. (EXTC Engg.)",
+    "experience": "13 Years",
+    "specialization": "Electronics and Telecommunication",
+    "email": "ekeshwari.rangari@gmail.com",
+    "image": "assets/faculty/electrical/ekeshwari-rangari.jpg"
+  },
+  {
+    "id": 26,
+    "name": "Prof. Salila M. Jena",
+    "department": "Electrical Engineering",
+    "designation": "Assistant Professor",
+    "qualification": "M.E. (Electrical Power System), B.E. (Electrical Engineering)",
+    "experience": "20 Years",
+    "specialization": "Network Analysis, Basic Electrical Engineering",
+    "email": "salilajena14@gmail.com",
+    "image": "assets/faculty/electrical/salila-jena.jpg"
+  },
+  {
+    "id": 27,
+    "name": "Mrs. Prajakta Y. Walke",
+    "department": "Civil Engineering",
+    "designation": "Assistant Professor",
+    "qualification": "B.E. Civil",
+    "experience": "2 Years",
+    "specialization": "B.E. Civil",
+    "email": "prajaktasadhankar.97@gmail.com",
+    "image": "assets/faculty/civil/prajakta-walke.jpg"
+  },
+  {
+    "id": 28,
+    "name": "Ms. Achal S. Bhoyar",
+    "department": "Civil Engineering",
+    "designation": "Assistant Professor",
+    "qualification": "B.E. Civil",
+    "experience": "2 Years",
+    "specialization": "B.E. Civil",
+    "email": "anbhoyar2001@gmail.com",
+    "image": "assets/faculty/civil/achal-bhoyar.jpg"
+  },
+  {
+    "id": 29,
+    "name": "Prof. Pranay Pramod Deogade",
+    "department": "Civil Engineering",
+    "designation": "Assistant Professor",
+    "qualification": "B.E., M.E., Ph.D. (Pursuing)",
+    "experience": "8+ Years",
+    "specialization": "Structural Engineering",
+    "email": "ppd.jcoet@gmail.com",
+    "image": "assets/faculty/civil/pranay-deogade.jpg"
+  },
+  {
+    "id": 30,
+    "name": "Prof. Abhijeet B. Moghe",
+    "department": "Civil Engineering",
+    "designation": "Assistant Professor",
+    "qualification": "B.E. Civil, M.Tech Structures",
+    "experience": "4 Years",
+    "specialization": "Structural Engineering",
+    "email": "abhi.moghe57@gmail.com",
+    "image": "assets/faculty/civil/abhijeet-moghe.jpg"
+  },
+  {
+    "id": 31,
+    "name": "Mr. Amol R. Bansod",
+    "department": "Civil Engineering",
+    "designation": "Assistant Professor",
+    "qualification": "M. Tech. Envo",
+    "experience": "8 Years",
+    "specialization": "M. Tech. Envo",
+    "email": "amolbansod33@gmail.com",
+    "image": "assets/faculty/civil/amol-bansod.jpg"
+  },
+  {
+    "id": 32,
+    "name": "Prof. Sagar Ratnakar Raut",
+    "department": "Civil Engineering",
+    "designation": "Assistant Professor",
+    "qualification": "M.Tech. (Structural Engineering), B.E. (Civil Engineering)",
+    "experience": "15 Years",
+    "specialization": "Structural Engineering",
+    "email": "sagar.raut@jcoet.ac.in",
+    "image": "assets/faculty/civil/sagar-raut.jpg"
+  },
+  {
+    "id": 33,
+    "name": "Prof. Vikas R. Bankar",
+    "department": "Civil Engineering",
+    "designation": "Assistant Professor",
+    "qualification": "M.E. (Structural Engg), B.E. (Civil Engineering)",
+    "experience": "13 Years",
+    "specialization": "Structural Engineering",
+    "email": "bankar.vikky@gmail.com",
+    "image": "assets/faculty/civil/vikas-bankar.jpg"
+  },
+  {
+    "id": 34,
+    "name": "Prof. Ritesh J. Raut",
+    "department": "Civil Engineering",
+    "designation": "Assistant Professor",
+    "qualification": "M.E. Structural Engineering, B.E. Civil Engineering",
+    "experience": "11 Years",
+    "specialization": "Structural Engineering",
+    "email": "rkriteshjayantraut@gmail.com",
+    "image": "assets/faculty/civil/ritesh-raut.jpg"
   }
 ]
 }
