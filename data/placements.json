@@ -1,0 +1,374 @@
+{
+  "placements": {
+    "statistics": {
+      "placementRate": 95,
+      "highestPackage": 45,
+      "averagePackage": 12,
+      "numberOfRecruiters": 85,
+      "internshipOpportunities": 120,
+      "jobOffers": 450,
+      "totalStudents": 480
+    },
+    "topRecruiters": [
+      {
+        "id": 1,
+        "name": "Tata Consultancy Services",
+        "shortName": "TCS",
+        "icon": "fa-brands fa-windows",
+        "color": "#000000",
+        "offersMade": 65,
+        "averagePackage": 11
+      },
+      {
+        "id": 2,
+        "name": "Infosys",
+        "shortName": "Infosys",
+        "icon": "fa-brands fa-java",
+        "color": "#0f766e",
+        "offersMade": 58,
+        "averagePackage": 10.5
+      },
+      {
+        "id": 3,
+        "name": "Wipro",
+        "shortName": "Wipro",
+        "icon": "fa-brands fa-codepen",
+        "color": "#d97706",
+        "offersMade": 52,
+        "averagePackage": 10
+      },
+      {
+        "id": 4,
+        "name": "Cognizant",
+        "shortName": "Cognizant",
+        "icon": "fa-solid fa-network-wired",
+        "color": "#9b1c1c",
+        "offersMade": 48,
+        "averagePackage": 9.5
+      },
+      {
+        "id": 5,
+        "name": "Capgemini",
+        "shortName": "Capgemini",
+        "icon": "fa-solid fa-cube",
+        "color": "#0066cc",
+        "offersMade": 42,
+        "averagePackage": 11.5
+      },
+      {
+        "id": 6,
+        "name": "Accenture",
+        "shortName": "Accenture",
+        "icon": "fa-solid fa-rocket",
+        "color": "#cc0000",
+        "offersMade": 38,
+        "averagePackage": 12
+      },
+      {
+        "id": 7,
+        "name": "Tech Mahindra",
+        "shortName": "Tech Mahindra",
+        "icon": "fa-solid fa-microchip",
+        "color": "#666666",
+        "offersMade": 35,
+        "averagePackage": 10.5
+      },
+      {
+        "id": 8,
+        "name": "HCL Technologies",
+        "shortName": "HCL",
+        "icon": "fa-solid fa-server",
+        "color": "#0099cc",
+        "offersMade": 32,
+        "averagePackage": 10
+      }
+    ],
+    "placementProcess": [
+      {
+        "step": 1,
+        "title": "Registration",
+        "description": "Students register with complete profile, resume, and academic details. Companies review profiles and shortlist candidates.",
+        "icon": "fa-solid fa-pen-clip",
+        "duration": "Month 1"
+      },
+      {
+        "step": 2,
+        "title": "Aptitude Test",
+        "description": "Online aptitude test assessing quantitative, reasoning, and English language skills. High scorers advance to technical rounds.",
+        "icon": "fa-solid fa-brain",
+        "duration": "Month 2"
+      },
+      {
+        "step": 3,
+        "title": "Technical Interview",
+        "description": "In-depth discussion on core subjects, programming skills, problem-solving abilities, and technical knowledge specific to the role.",
+        "icon": "fa-solid fa-code",
+        "duration": "Month 2-3"
+      },
+      {
+        "step": 4,
+        "title": "HR Interview",
+        "description": "Assessment of communication skills, personality traits, cultural fit, and interpersonal abilities with the organization.",
+        "icon": "fa-solid fa-handshake",
+        "duration": "Month 3"
+      },
+      {
+        "step": 5,
+        "title": "Final Selection",
+        "description": "Selected candidates receive offer letters with package details. Background verification and onboarding process initiated.",
+        "icon": "fa-solid fa-check",
+        "duration": "Month 3-4"
+      }
+    ],
+    "successStories": [
+      {
+        "id": 1,
+        "name": "Rahul Sharma",
+        "department": "Computer Engineering",
+        "company": "TCS",
+        "package": 18,
+        "joiningYear": 2023,
+        "quote": "The placement cell provided excellent guidance throughout the recruitment process. The mock interviews and aptitude training really boosted my confidence.",
+        "role": "Systems Engineer",
+        "rating": 5
+      },
+      {
+        "id": 2,
+        "name": "Priya Patel",
+        "department": "Electronics Engineering",
+        "company": "Infosys",
+        "package": 16,
+        "joiningYear": 2023,
+        "quote": "JCOET's curriculum perfectly aligned with industry needs. The internship opportunities and industry interactions prepared me for real-world challenges.",
+        "role": "Software Engineer",
+        "rating": 5
+      },
+      {
+        "id": 3,
+        "name": "Amit Kumar",
+        "department": "Mechanical Engineering",
+        "company": "Wipro",
+        "package": 14,
+        "joiningYear": 2023,
+        "quote": "The faculty's mentorship and the collaborative learning environment at JCOET were instrumental in my development as an engineer.",
+        "role": "Engineering Analyst",
+        "rating": 5
+      },
+      {
+        "id": 4,
+        "name": "Neha Singh",
+        "department": "AI & Data Science",
+        "company": "Capgemini",
+        "package": 20,
+        "joiningYear": 2023,
+        "quote": "The AI & Data Science program at JCOET is cutting-edge. I received multiple offers and chose Capgemini for their innovation team.",
+        "role": "Data Science Engineer",
+        "rating": 5
+      },
+      {
+        "id": 5,
+        "name": "Vikram Desai",
+        "department": "Civil Engineering",
+        "company": "Tech Mahindra",
+        "package": 12,
+        "joiningYear": 2023,
+        "quote": "From internship to full-time role, JCOET provided all the support I needed. The placement team was always there to guide us.",
+        "role": "Software Developer",
+        "rating": 5
+      },
+      {
+        "id": 6,
+        "name": "Sneha Gupta",
+        "department": "Electrical Engineering",
+        "company": "HCL",
+        "package": 15,
+        "joiningYear": 2023,
+        "quote": "The placement process was transparent and well-organized. I'm grateful for the opportunities JCOET provided during my academic journey.",
+        "role": "Systems Engineer",
+        "rating": 5
+      }
+    ],
+    "trainingPrograms": [
+      {
+        "id": 1,
+        "name": "Aptitude Training",
+        "description": "Quantitative reasoning, logical analysis, and verbal ability sessions with regular mock tests and feedback.",
+        "icon": "fa-solid fa-calculator",
+        "modules": ["Quantitative Aptitude", "Logical Reasoning", "Verbal Ability"],
+        "duration": "12 weeks",
+        "frequency": "Weekly Classes"
+      },
+      {
+        "id": 2,
+        "name": "Soft Skills",
+        "description": "Communication, presentation, leadership, and interpersonal skills development through interactive workshops.",
+        "icon": "fa-solid fa-microphone",
+        "modules": ["Public Speaking", "Presentation Skills", "Group Discussion", "Leadership"],
+        "duration": "8 weeks",
+        "frequency": "Bi-weekly Workshops"
+      },
+      {
+        "id": 3,
+        "name": "Mock Interviews",
+        "description": "One-on-one mock technical and HR interviews with industry professionals and placement officers.",
+        "icon": "fa-solid fa-person-circle-check",
+        "modules": ["Technical Rounds", "HR Rounds", "Case Studies"],
+        "duration": "Ongoing",
+        "frequency": "On-demand Sessions"
+      },
+      {
+        "id": 4,
+        "name": "Coding Preparation",
+        "description": "Data structures, algorithms, and coding challenges using competitive programming platforms.",
+        "icon": "fa-solid fa-code",
+        "modules": ["Data Structures", "Algorithms", "Coding Contests", "Problem Solving"],
+        "duration": "16 weeks",
+        "frequency": "Thrice Weekly"
+      },
+      {
+        "id": 5,
+        "name": "Industry Workshops",
+        "description": "Technical workshops led by industry experts covering latest technologies and real-world applications.",
+        "icon": "fa-solid fa-industry",
+        "modules": ["Cloud Computing", "AI & ML", "Web Development", "DevOps", "Cybersecurity"],
+        "duration": "Varies",
+        "frequency": "Monthly"
+      },
+      {
+        "id": 6,
+        "name": "Resume Building",
+        "description": "Professional resume writing guidance with industry-standard formats and ATS optimization.",
+        "icon": "fa-solid fa-file-lines",
+        "modules": ["Resume Writing", "LinkedIn Profile", "Cover Letters"],
+        "duration": "4 weeks",
+        "frequency": "Individual Sessions"
+      }
+    ],
+    "internshipBenefits": [
+      {
+        "id": 1,
+        "title": "Diverse Sectors",
+        "description": "Internships across IT, consulting, manufacturing, finance, and other sectors to match your interests.",
+        "icon": "fa-solid fa-briefcase",
+        "gradient": "from-primary to-primary-dark"
+      },
+      {
+        "id": 2,
+        "title": "Paid Internships",
+        "description": "Most internships are paid, ranging from ₹10,000 to ₹50,000+ per month depending on role and company.",
+        "icon": "fa-solid fa-coins",
+        "gradient": "from-secondary to-yellow-500"
+      },
+      {
+        "id": 3,
+        "title": "Skill Development",
+        "description": "Hands-on experience with real projects, mentorship from professionals, and rapid skill development.",
+        "icon": "fa-solid fa-chart-line",
+        "gradient": "from-green-600 to-green-500"
+      },
+      {
+        "id": 4,
+        "title": "Placement Advantage",
+        "description": "Internships often lead to full-time offers. 40% of our interns receive pre-placement offers from their companies.",
+        "icon": "fa-solid fa-star",
+        "gradient": "from-blue-600 to-cyan-400"
+      },
+      {
+        "id": 5,
+        "title": "Networking",
+        "description": "Build professional connections, learn industry practices, and expand your career network.",
+        "icon": "fa-solid fa-network-wired",
+        "gradient": "from-purple-700 to-purple-400"
+      },
+      {
+        "id": 6,
+        "title": "Certificate & Credit",
+        "description": "Official internship certificates and academic credits that boost your resume and transcript.",
+        "icon": "fa-solid fa-award",
+        "gradient": "from-red-600 to-red-400"
+      }
+    ],
+    "placementOfficer": {
+      "name": "Dr. Anuja Deshmukh",
+      "title": "Director of Placements, JCOET",
+      "qualification": "PhD in Engineering Management",
+      "experience": "15 years in placement and career development",
+      "message": "At JCOET, we believe placements are not just about landing a job, but launching a career. Our dedicated placement cell works tirelessly to create opportunities that match student aspirations with industry needs. With 95% placement rate and partnerships with 85+ leading organizations, we're proud of our track record. We invest in comprehensive training programs, maintain strong recruiter relationships, and provide personalized guidance to ensure every student gets the best opportunity to excel in their chosen field.",
+      "email": "placements@jcoet.ac.in",
+      "phone": "+91-XX-XXXX-XXXX"
+    },
+    "placementsByYear": [
+      {
+        "year": 2023,
+        "totalStudents": 480,
+        "placed": 456,
+        "internships": 115,
+        "averagePackage": 12,
+        "highestPackage": 45,
+        "companies": 85
+      },
+      {
+        "year": 2022,
+        "totalStudents": 470,
+        "placed": 445,
+        "internships": 105,
+        "averagePackage": 11.5,
+        "highestPackage": 42,
+        "companies": 80
+      },
+      {
+        "year": 2021,
+        "totalStudents": 460,
+        "placed": 434,
+        "internships": 95,
+        "averagePackage": 11,
+        "highestPackage": 40,
+        "companies": 75
+      }
+    ],
+    "placementsByDepartment": [
+      {
+        "department": "Computer Engineering",
+        "placed": 95,
+        "averagePackage": 15,
+        "highestPackage": 45,
+        "topCompanies": ["TCS", "Infosys", "Capgemini"]
+      },
+      {
+        "department": "AI & Data Science",
+        "placed": 88,
+        "averagePackage": 18,
+        "highestPackage": 45,
+        "topCompanies": ["Capgemini", "Accenture", "HCL"]
+      },
+      {
+        "department": "Electronics Engineering",
+        "placed": 85,
+        "averagePackage": 12,
+        "highestPackage": 35,
+        "topCompanies": ["TCS", "Wipro", "Tech Mahindra"]
+      },
+      {
+        "department": "Mechanical Engineering",
+        "placed": 80,
+        "averagePackage": 11,
+        "highestPackage": 28,
+        "topCompanies": ["TCS", "Infosys", "Cognizant"]
+      },
+      {
+        "department": "Electrical Engineering",
+        "placed": 78,
+        "averagePackage": 10.5,
+        "highestPackage": 30,
+        "topCompanies": ["HCL", "Wipro", "Tech Mahindra"]
+      },
+      {
+        "department": "Civil Engineering",
+        "placed": 72,
+        "averagePackage": 9,
+        "highestPackage": 25,
+        "topCompanies": ["TCS", "Cognizant", "Infosys"]
+      }
+    ]
+  }
+}

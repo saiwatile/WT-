@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Computer Engineering Department at JCOET - Meet our expert faculty, explore programs, and discover opportunities in Computer Science and Engineering.">
+    <title>Computer Engineering Department | JCOET</title>
+    
+    <link rel="icon" type="image/png" href="assets/Logo.png">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+    
+    <!-- Professional CSS -->
+    <link rel="stylesheet" href="css/professional.css">
+    
+    <style>
+        .dept-hero {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+            padding: var(--space-20) 0 var(--space-16);
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .dept-hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+        
+        .dept-hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 800px;
+        }
+        
+        .dept-icon {
+            width: 80px;
+            height: 80px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: var(--radius-xl);
+            display: grid;
+            place-items: center;
+            font-size: 2.5rem;
+            margin-bottom: var(--space-6);
+        }
+        
+        .faculty-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: var(--space-8);
+            margin-top: var(--space-12);
+        }
+        
+        .faculty-card {
+            background: white;
+            border-radius: var(--radius-xl);
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+            transition: all var(--transition-base);
+            border: 1px solid rgba(15, 23, 42, 0.08);
+        }
+        
+        .faculty-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-2xl);
+        }
+        
+        .faculty-image {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            background: linear-gradient(135deg, #e0e7ff 0%, #dbeafe 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            color: #3b82f6;
+        }
+        
+        .faculty-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .faculty-info {
+            padding: var(--space-6);
+        }
+        
+        .faculty-name {
+            font-size: var(--text-xl);
+            color: var(--color-navy);
+            margin-bottom: var(--space-2);
+            font-weight: 700;
+        }
+        
+        .faculty-designation {
+            color: var(--color-secondary);
+            font-weight: 600;
+            font-size: var(--text-sm);
+            margin-bottom: var(--space-4);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .faculty-details {
+            display: flex;
+            flex-direction: column;
+            gap: var(--space-3);
+            margin-bottom: var(--space-4);
+        }
+        
+        .faculty-detail {
+            display: flex;
+            align-items: flex-start;
+            gap: var(--space-2);
+            font-size: var(--text-sm);
+            color: var(--color-slate);
+        }
+        
+        .faculty-detail i {
+            color: var(--color-primary);
+            margin-top: 2px;
+            flex-shrink: 0;
+        }
+        
+        .faculty-contact {
+            display: flex;
+            gap: var(--space-3);
+            padding-top: var(--space-4);
+            border-top: 1px solid rgba(15, 23, 42, 0.1);
+        }
+        
+        .contact-btn {
+            flex: 1;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: var(--space-2);
+            padding: var(--space-3);
+            border-radius: var(--radius-md);
+            font-size: var(--text-sm);
+            font-weight: 600;
+            transition: all var(--transition-fast);
+            text-decoration: none;
+        }
+        
+        .contact-btn-email {
+            background: var(--color-primary);
+            color: white;
+        }
+        
+        .contact-btn-email:hover {
+            background: var(--color-primary-dark);
+            transform: translateY(-2px);
+        }
+        
+        .hod-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #dc2626, #b91c1c);
+            color: white;
+            padding: var(--space-1) var(--space-3);
+            border-radius: var(--radius-full);
+            font-size: var(--text-xs);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: var(--space-3);
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: var(--space-6);
+            margin-top: var(--space-12);
+        }
+        
+        .stat-card {
+            text-align: center;
+            padding: var(--space-6);
+            background: white;
+            border-radius: var(--radius-xl);
+            box-shadow: var(--shadow-md);
+        }
+        
+        .stat-number {
+            font-size: var(--text-4xl);
+            font-weight: 800;
+            color: var(--color-primary);
+            font-family: var(--font-display);
+        }
+        
+        .stat-label {
+            color: var(--color-slate);
+            font-size: var(--text-sm);
+            margin-top: var(--space-2);
+        }
+    </style>
+</head>
+<body>
+    
+    <!-- Header -->
+    <div id="header-placeholder"></div>
+    
+    <!-- Main Content -->
+    <main id="main-content">
+        
+        <!-- Department Hero -->
+        <section class="dept-hero">
+            <div class="container">
+                <div class="dept-hero-content" data-animate="fade-in">
+                    <div class="dept-icon">
+                        <i class="fa-solid fa-laptop-code"></i>
+                    </div>
+                    <h1 style="color: white; margin-bottom: var(--space-4);">Computer Engineering Department</h1>
+                    <p style="font-size: var(--text-lg); color: rgba(255, 255, 255, 0.9); margin-bottom: var(--space-6);">
+                        Empowering future technologists with cutting-edge knowledge in Computer Science, Software Engineering, AI, Machine Learning, and emerging technologies.
+                    </p>
+                    
+                    <!-- Quick Stats -->
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: var(--space-6); margin-top: var(--space-8);">
+                        <div>
+                            <div style="font-size: var(--text-3xl); font-weight: 800; margin-bottom: var(--space-1);">16</div>
+                            <div style="font-size: var(--text-sm); opacity: 0.9;">Faculty Members</div>
+                        </div>
+                        <div>
+                            <div style="font-size: var(--text-3xl); font-weight: 800; margin-bottom: var(--space-1);">3</div>
+                            <div style="font-size: var(--text-sm); opacity: 0.9;">Ph.D. Holders</div>
+                        </div>
+                        <div>
+                            <div style="font-size: var(--text-3xl); font-weight: 800; margin-bottom: var(--space-1);">17+</div>
+                            <div style="font-size: var(--text-sm); opacity: 0.9;">Years Experience</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Faculty Section -->
+        <section class="section">
+            <div class="container">
+                <div class="text-center" style="margin-bottom: var(--space-12);">
+                    <h2 data-animate="fade-in">Our Expert Faculty</h2>
+                    <p style="max-width: 60ch; margin-inline: auto; color: var(--color-slate);">
+                        Meet our dedicated team of experienced professors and researchers committed to excellence in education and innovation.
+                    </p>
+                </div>
+                
+                <!-- Faculty Grid -->
+                <div class="faculty-grid" id="faculty-container">
+                    <!-- Faculty cards will be loaded here by JavaScript -->
+                </div>
+            </div>
+        </section>
+        
+    </main>
+    
+    <!-- Footer -->
+    <div id="footer-placeholder"></div>
+    
+    <!-- Scripts -->
+    <script src="js/professional.js"></script>
+    <script>
+        // Load header and footer
+        fetch('includes/header.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('header-placeholder').innerHTML = data;
+                if (window.JCOET) window.JCOET.Navigation.init();
+            });
+        
+        fetch('includes/footer.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('footer-placeholder').innerHTML = data;
+            });
+        
+        // Load and display faculty
+        fetch('data/faculty-computer.json')
+            .then(response => response.json())
+            .then(faculty => {
+                const container = document.getElementById('faculty-container');
+                
+                // Sort: HOD first, then by experience
+                faculty.sort((a, b) => {
+                    if (a.isHOD) return -1;
+                    if (b.isHOD) return 1;
+                    return 0;
+                });
+                
+                faculty.forEach(member => {
+                    const card = document.createElement('div');
+                    card.className = 'faculty-card';
+                    card.setAttribute('data-animate', 'fade-in');
+                    
+                    // Extract first name for image alt
+                    const firstName = member.name.split(' ')[1] || member.name.split(' ')[0];
+                    
+                    card.innerHTML = `
+                        <div class="faculty-image">
+                            <img src="${member.image}" 
+                                 alt="${member.name}" 
+                                 onerror="this.parentElement.innerHTML='<i class=\\'fa-solid fa-user\\'></i>'">
+                        </div>
+                        <div class="faculty-info">
+                            ${member.isHOD ? '<span class="hod-badge">Head of Department</span>' : ''}
+                            <h3 class="faculty-name">${member.name}</h3>
+                            <div class="faculty-designation">${member.designation}</div>
+                            
+                            <div class="faculty-details">
+                                <div class="faculty-detail">
+                                    <i class="fa-solid fa-graduation-cap"></i>
+                                    <span>${member.qualification}</span>
+                                </div>
+                                <div class="faculty-detail">
+                                    <i class="fa-solid fa-briefcase"></i>
+                                    <span>Experience: ${member.experience}</span>
+                                </div>
+                                <div class="faculty-detail">
+                                    <i class="fa-solid fa-star"></i>
+                                    <span>${member.specialization}</span>
+                                </div>
+                            </div>
+                            
+                            ${member.email !== 'N/A' ? `
+                            <div class="faculty-contact">
+                                <a href="mailto:${member.email}" class="contact-btn contact-btn-email">
+                                    <i class="fa-solid fa-envelope"></i>
+                                    <span>Email</span>
+                                </a>
+                            </div>
+                            ` : ''}
+                        </div>
+                    `;
+                    
+                    container.appendChild(card);
+                });
+            })
+            .catch(error => {
+                console.error('Error loading faculty data:', error);
+                document.getElementById('faculty-container').innerHTML = `
+                    <div style="grid-column: 1 / -1; text-align: center; padding: var(--space-12); color: var(--color-slate);">
+                        <i class="fa-solid fa-exclamation-circle" style="font-size: 3rem; margin-bottom: var(--space-4); color: var(--color-error);"></i>
+                        <p>Unable to load faculty information. Please try again later.</p>
+                    </div>
+                `;
+            });
+    </script>
+</body>
+</html>

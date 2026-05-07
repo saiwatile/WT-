@@ -472,7 +472,183 @@
     };
 
     // ========================================
-    // 7. INITIALIZATION
+    // 7. FACULTY MANAGEMENT SYSTEM
+    // ========================================
+    
+    const FacultyManager = {
+        allFaculty: [],
+        filteredFaculty: [],
+        
+        init() {
+            console.log('🔷 FacultyManager: Initializing...');
+            this.facultyGrid = document.getElementById('faculty-grid');
+            this.searchInput = document.getElementById('faculty-search');
+            this.departmentFilter = document.getElementById('department-filter');
+            this.noMessageEl = document.getElementById('no-faculty-message');
+            
+            console.log('🔷 FacultyManager: DOM Elements found:', {
+                gridFound: !!this.facultyGrid,
+                searchFound: !!this.searchInput,
+                filterFound: !!this.departmentFilter,
+                messageFound: !!this.noMessageEl
+            });
+            
+            // Only initialize if we're on the academics page
+            if (!this.facultyGrid) {
+                console.log('🔷 FacultyManager: Not on academics page, skipping initialization');
+                return;
+            }
+            
+            this.loadFacultyData();
+            this.setupEventListeners();
+        },
+        
+        async loadFacultyData() {
+            try {
+                console.log('🔷 FacultyManager: Loading faculty data from data/faculty.json...');
+                const response = await fetch('data/faculty.json');
+                
+                if (!response.ok) {
+                    throw new Error(`HTTP ${response.status}: ${response.statusText}`);
+                }
+                
+                const data = await response.json();
+                console.log('🔷 FacultyManager: Raw JSON received:', data);
+                
+                this.allFaculty = data.faculty || [];
+                console.log(`🔷 FacultyManager: Loaded ${this.allFaculty.length} faculty members`);
+                console.log('🔷 FacultyManager: Faculty sample:', this.allFaculty[0]);
+                
+                // Set filteredFaculty for subsequent filtering operations
+                this.filteredFaculty = [...this.allFaculty];
+                
+                // Initial render of all faculty, bypassing filters for the first display
+                this.renderFaculty();
+                console.log('✅ FacultyManager: Initial rendering complete');
+            } catch (error) {
+                console.error('❌ FacultyManager Error loading faculty data:', error);
+                console.error('❌ Error details:', {
+                    message: error.message,
+                    stack: error.stack
+                });
+                this.showEmptyState('Failed to load faculty data');
+            }
+        },
+        
+        setupEventListeners() {
+            if (this.searchInput) {
+                this.searchInput.addEventListener('input', utils.debounce(() => {
+                    this.applyFilters();
+                }, 300));
+            }
+            
+            if (this.departmentFilter) {
+                this.departmentFilter.addEventListener('change', () => {
+                    this.applyFilters();
+                });
+            }
+        },
+        
+        applyFilters() {
+            const searchTerm = this.searchInput.value.toLowerCase();
+            const selectedDepartment = this.departmentFilter.value; // Get the raw value
+            
+            console.log('🔷 FacultyManager: Applying filters...', {
+                searchTerm: searchTerm || '(empty)',
+                selectedDepartment: selectedDepartment || '(all)',
+                totalFaculty: this.allFaculty.length
+            });
+            
+            this.filteredFaculty = this.allFaculty.filter(faculty => {
+                const matchesSearch = !searchTerm || 
+                    faculty.name.toLowerCase().includes(searchTerm) ||
+                    (faculty.qualifications && faculty.qualifications.some(q => q.toLowerCase().includes(searchTerm))) || // Added qualification search
+                    faculty.specialization.toLowerCase().includes(searchTerm) ||
+                    faculty.designation.toLowerCase().includes(searchTerm);
+                
+                // Determine if we should filter by department
+                // Treat empty string, "all", or "all departments" (case-insensitive) as "show all"
+                const shouldFilterByDepartment = !(
+                    selectedDepartment === '' ||
+                    selectedDepartment.toLowerCase() === 'all' ||
+                    selectedDepartment.toLowerCase() === 'all departments'
+                );
+
+                const matchesDept = !shouldFilterByDepartment || faculty.department === selectedDepartment;
+                
+                const matches = matchesSearch && matchesDept;
+                
+                console.log(`   - ${faculty.name}: Search: ${matchesSearch} (Term: "${searchTerm}"), Dept: ${matchesDept} (Selected: "${selectedDepartment}")`);
+                
+                return matches;
+            });
+            
+            console.log(`🔷 FacultyManager: Filter result: ${this.filteredFaculty.length} matches`);
+            
+            this.renderFaculty();
+        },
+        
+        renderFaculty(facultyListToRender = this.filteredFaculty) { // Use filteredFaculty by default
+            console.log(`🔷 FacultyManager: Rendering ${this.filteredFaculty.length} faculty members...`);
+            
+            if (this.filteredFaculty.length === 0) {
+                console.warn('⚠️ FacultyManager: No faculty to render, showing empty state');
+                this.showEmptyState('No faculty members found matching your criteria');
+                return;
+            }
+            this.noMessageEl.style.display = 'none'; // Ensure empty state message is hidden
+            this.facultyGrid.innerHTML = facultyListToRender.map(faculty => this.createFacultyCard(faculty)).join('');
+            this.noMessageEl.style.display = 'none';
+            console.log('✅ FacultyManager: Faculty cards rendered successfully');
+        },
+        
+        createFacultyCard(faculty) {
+            return `
+                <div class="faculty-card" data-animate="fade-in">
+                    <div class="faculty-avatar">
+                        ${faculty.image ? `<img src="${faculty.image}" alt="${faculty.name}" class="faculty-image">` : `<i class="fa-solid fa-user-tie faculty-avatar-placeholder"></i>`}
+                    </div>
+                    <div class="faculty-info">
+                        <div class="faculty-name">${faculty.name}</div>
+                        <div class="faculty-designation">${faculty.designation}</div>
+                        <div class="faculty-department">
+                            <i class="fa-solid fa-graduation-cap" style="margin-right: var(--space-1);"></i>
+                            ${faculty.department}
+                        </div>
+                        <div class="faculty-specialization">
+                            <strong>Specialization:</strong> ${faculty.specialization}
+                        </div>
+                        <div class="faculty-experience">
+                            <i class="fa-solid fa-briefcase"></i>
+                            <span>${faculty.experience}</span>
+                        </div>
+                    </div>
+                    <div class="faculty-contact">
+                        <a href="mailto:${faculty.email}" class="faculty-email">
+                            <i class="fa-solid fa-envelope" style="margin-right: var(--space-1);"></i>
+                            ${faculty.email}
+                        </a>
+                    </div>
+                </div>
+            `;
+        },
+        
+        showEmptyState(message) {
+            this.facultyGrid.innerHTML = `
+                <div style="grid-column: 1 / -1;">
+                    <div class="empty-state">
+                        <i class="fa-solid fa-search"></i>
+                        <h3>${message}</h3>
+                        <p>Try adjusting your search or filter criteria</p>
+                    </div>
+                </div>
+            `;
+            this.noMessageEl.style.display = 'none';
+        }
+    };
+
+    // ========================================
+    // 8. INITIALIZATION
     // ========================================
     
     function init() {
@@ -490,6 +666,7 @@
         Animations.init();
         Accessibility.init();
         Performance.init();
+        FacultyManager.init();
         
         // Log initialization (remove in production)
         console.log('✅ JCOET Professional Website Initialized');
@@ -505,7 +682,8 @@
         Forms,
         Animations,
         Accessibility,
-        Performance
+        Performance,
+        FacultyManager
     };
 
 })();

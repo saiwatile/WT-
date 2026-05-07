@@ -3,44 +3,403 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Academics | JCOET</title>
+    <meta name="description" content="Academics at JCOET - Explore our engineering programs, departments, faculty, and research initiatives.">
+    <meta name="keywords" content="JCOET academics, engineering programs, departments, faculty, research">
+    
+    <title>Academics | JCOET - Jagadambha College of Engineering & Technology</title>
+    
     <link rel="icon" type="image/png" href="assets/Logo.png">
+    
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+    
+    <!-- Professional Stylesheet -->
     <link rel="stylesheet" href="css/professional.css">
 </head>
 <body>
+    
+    <!-- Header Component -->
     <div id="header-placeholder"></div>
     
+    <!-- Main Content -->
     <main id="main-content">
-        <section class="section" style="min-height: 70vh; display: flex; align-items: center;">
-            <div class="container text-center">
-                <div style="max-width: 600px; margin: 0 auto;">
-                    <i class="fa-solid fa-graduation-cap" style="font-size: 5rem; color: var(--color-secondary); margin-bottom: var(--space-6);"></i>
-                    <h1>Academics</h1>
-                    <p style="font-size: var(--text-lg); color: var(--color-slate); margin-bottom: var(--space-8);">This page is being updated with our new professional design. Check back soon!</p>
-                    <a href="index.html" class="btn btn-primary">
-                        <i class="fa-solid fa-home"></i>
-                        <span>Back to Home</span>
+        
+        <!-- Hero Section -->
+        <section class="hero" aria-label="Academics at JCOET">
+            <div class="container">
+                <div class="hero-grid">
+                    <div class="hero-copy" data-animate="fade-in">
+                        <h1>Excellence in <span style="color: var(--color-secondary);">Engineering Education</span></h1>
+                        <p class="hero-tagline">Comprehensive Programs & World-Class Faculty</p>
+                        <p>Explore our cutting-edge engineering programs designed to prepare students for global leadership in technology, innovation, and sustainable development.</p>
+                    </div>
+                    <div class="hero-visual" data-animate="slide-in-left">
+                        <div style="position: relative; width: 100%; max-width: 500px;">
+                            <div style="width: 100%; aspect-ratio: 1; background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark)); border-radius: var(--radius-2xl); display: grid; place-items: center; box-shadow: var(--shadow-2xl);">
+                                <i class="fa-solid fa-graduation-cap" style="font-size: 8rem; color: rgba(255, 255, 255, 0.3);"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Departments Overview Section -->
+        <section class="section">
+            <div class="container">
+                <div class="text-center" style="margin-bottom: var(--space-12);">
+                    <h2 data-animate="fade-in">Our Programs</h2>
+                    <p style="max-width: 60ch; margin-inline: auto; color: var(--color-slate);">We offer comprehensive undergraduate programs in engineering with a focus on practical learning, research, and industry engagement.</p>
+                </div>
+                
+                <!-- Department Cards -->
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--space-8);" id="departments-grid">
+                    <!-- Cards will be populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+        
+        <!-- Faculty Section -->
+        <section class="section" style="background: var(--color-gray-light);">
+            <div class="container">
+                <div class="text-center" style="margin-bottom: var(--space-8);">
+                    <h2 data-animate="fade-in">Our Faculty</h2>
+                    <p style="max-width: 60ch; margin-inline: auto; color: var(--color-slate); margin-bottom: var(--space-8);">Learn from experienced educators and industry professionals dedicated to nurturing the next generation of engineers.</p>
+                </div>
+                
+                <!-- Faculty Filters -->
+                <div style="margin-bottom: var(--space-8); display: flex; gap: var(--space-4); flex-wrap: wrap; justify-content: center;">
+                    <input type="text" id="faculty-search" class="faculty-search" placeholder="Search faculty by name or specialization..." style="min-width: 300px;">
+                    <select id="department-filter" class="department-filter" aria-label="Filter by department">
+                        <option value="">All Departments</option>
+                        <option value="Computer Engineering">Computer Engineering</option>
+                        <option value="Electronics & Telecommunication">Electronics & Telecommunication</option>
+                        <option value="Electrical Engineering">Electrical Engineering</option>
+                        <option value="Civil Engineering">Civil Engineering</option>
+                        <option value="Mechanical Engineering">Mechanical Engineering</option>
+                        <option value="AI & Data Science">AI & Data Science</option>
+                    </select>
+                </div>
+                
+                <!-- Faculty Grid -->
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: var(--space-6);" id="faculty-grid">
+                    <!-- Faculty cards will be populated by JavaScript -->
+                </div>
+                
+                <!-- No Results Message -->
+                <div id="no-faculty-message" style="text-align: center; padding: var(--space-12); display: none;">
+                    <p style="color: var(--color-slate); font-size: var(--text-lg);">No faculty members found matching your criteria.</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Laboratories & Facilities Section -->
+        <section class="section">
+            <div class="container">
+                <div class="text-center" style="margin-bottom: var(--space-12);">
+                    <h2 data-animate="fade-in">State-of-the-Art Labs & Facilities</h2>
+                    <p style="max-width: 60ch; margin-inline: auto; color: var(--color-slate);">Our college is equipped with modern laboratories and infrastructure to support hands-on learning and research.</p>
+                </div>
+                
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: var(--space-6);">
+                    <!-- Computer Lab -->
+                    <div class="card" data-animate="fade-in">
+                        <div style="width: 60px; height: 60px; background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark)); border-radius: var(--radius-lg); display: grid; place-items: center; margin-bottom: var(--space-4);">
+                            <i class="fa-solid fa-computer" style="font-size: var(--text-2xl); color: white;"></i>
+                        </div>
+                        <h3>Computer Laboratories</h3>
+                        <p>Advanced computing facilities with latest software and hardware for hands-on programming and development.</p>
+                    </div>
+                    
+                    <!-- Electronics Lab -->
+                    <div class="card" data-animate="fade-in">
+                        <div style="width: 60px; height: 60px; background: linear-gradient(135deg, var(--color-secondary), #f59e0b); border-radius: var(--radius-lg); display: grid; place-items: center; margin-bottom: var(--space-4);">
+                            <i class="fa-solid fa-microchip" style="font-size: var(--text-2xl); color: white;"></i>
+                        </div>
+                        <h3>Electronics Laboratory</h3>
+                        <p>Well-equipped lab for circuit design, PCB development, and electronic systems experimentation.</p>
+                    </div>
+                    
+                    <!-- Mechanical Lab -->
+                    <div class="card" data-animate="fade-in">
+                        <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #7c3aed, #6d28d9); border-radius: var(--radius-lg); display: grid; place-items: center; margin-bottom: var(--space-4);">
+                            <i class="fa-solid fa-wrench" style="font-size: var(--text-2xl); color: white;"></i>
+                        </div>
+                        <h3>Mechanical Workshop</h3>
+                        <p>Complete machine shop with CNC, lathe, and milling machines for manufacturing and prototyping.</p>
+                    </div>
+                    
+                    <!-- Civil Lab -->
+                    <div class="card" data-animate="fade-in">
+                        <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #dc2626, #b91c1c); border-radius: var(--radius-lg); display: grid; place-items: center; margin-bottom: var(--space-4);">
+                            <i class="fa-solid fa-building" style="font-size: var(--text-2xl); color: white;"></i>
+                        </div>
+                        <h3>Civil Engineering Lab</h3>
+                        <p>Comprehensive laboratory for material testing, structural analysis, and construction technology studies.</p>
+                    </div>
+                    
+                    <!-- Library -->
+                    <div class="card" data-animate="fade-in">
+                        <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #059669, #047857); border-radius: var(--radius-lg); display: grid; place-items: center; margin-bottom: var(--space-4);">
+                            <i class="fa-solid fa-book" style="font-size: var(--text-2xl); color: white;"></i>
+                        </div>
+                        <h3>Digital Library</h3>
+                        <p>Extensive collection of books, journals, and online resources with modern reading facilities.</p>
+                    </div>
+                    
+                    <!-- Research Center -->
+                    <div class="card" data-animate="fade-in">
+                        <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #0284c7, #0369a1); border-radius: var(--radius-lg); display: grid; place-items: center; margin-bottom: var(--space-4);">
+                            <i class="fa-solid fa-flask-vial" style="font-size: var(--text-2xl); color: white;"></i>
+                        </div>
+                        <h3>Research Center</h3>
+                        <p>Dedicated research facilities supporting faculty and student research projects in emerging technologies.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Research & Innovation Section -->
+        <section class="section" style="background: var(--color-gray-light);">
+            <div class="container">
+                <div class="text-center" style="margin-bottom: var(--space-12);">
+                    <h2 data-animate="fade-in">Research & Innovation</h2>
+                    <p style="max-width: 60ch; margin-inline: auto; color: var(--color-slate);">JCOET is committed to advancing knowledge through research and fostering a culture of innovation.</p>
+                </div>
+                
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: var(--space-6);">
+                    <div class="card" data-animate="fade-in">
+                        <h3>Research Groups</h3>
+                        <p>Active research groups across departments working on AI, IoT, renewable energy, smart infrastructure, and sustainable technologies.</p>
+                        <a href="#" style="color: var(--color-primary); font-weight: 600; display: inline-flex; align-items: center; gap: var(--space-2); margin-top: var(--space-3);">
+                            Learn More <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                    
+                    <div class="card" data-animate="fade-in">
+                        <h3>Publications</h3>
+                        <p>Faculty and students regularly publish research papers in international journals and present at conferences.</p>
+                        <a href="#" style="color: var(--color-primary); font-weight: 600; display: inline-flex; align-items: center; gap: var(--space-2); margin-top: var(--space-3);">
+                            View Publications <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                    
+                    <div class="card" data-animate="fade-in">
+                        <h3>Innovation Hub</h3>
+                        <p>Student incubation center supporting entrepreneurship, startup development, and technology commercialization.</p>
+                        <a href="#" style="color: var(--color-primary); font-weight: 600; display: inline-flex; align-items: center; gap: var(--space-2); margin-top: var(--space-3);">
+                            Explore <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Curriculum & Resources Section -->
+        <section class="section">
+            <div class="container">
+                <div class="text-center" style="margin-bottom: var(--space-12);">
+                    <h2 data-animate="fade-in">Curriculum & Learning Resources</h2>
+                    <p style="max-width: 60ch; margin-inline: auto; color: var(--color-slate);">Our curriculum is regularly updated to align with industry standards and emerging technologies.</p>
+                </div>
+                
+                <div style="max-width: 900px; margin: 0 auto;">
+                    <div class="card" data-animate="fade-in" style="margin-bottom: var(--space-6);">
+                        <h3 style="color: var(--color-primary); margin-bottom: var(--space-4);">4-Year B.Tech Programs</h3>
+                        <ul style="list-style: none; padding: 0; color: var(--color-slate);">
+                            <li style="padding: var(--space-2) 0; display: flex; gap: var(--space-3); align-items: flex-start;">
+                                <i class="fa-solid fa-check" style="color: var(--color-success); margin-top: 4px;"></i>
+                                <span><strong>Semester System</strong> - 8 semesters with theoretical and practical components</span>
+                            </li>
+                            <li style="padding: var(--space-2) 0; display: flex; gap: var(--space-3); align-items: flex-start;">
+                                <i class="fa-solid fa-check" style="color: var(--color-success); margin-top: 4px;"></i>
+                                <span><strong>Internships</strong> - Mandatory industrial training in 6th and 7th semester</span>
+                            </li>
+                            <li style="padding: var(--space-2) 0; display: flex; gap: var(--space-3); align-items: flex-start;">
+                                <i class="fa-solid fa-check" style="color: var(--color-success); margin-top: 4px;"></i>
+                                <span><strong>Electives</strong> - Choice of specialized courses in core and open electives</span>
+                            </li>
+                            <li style="padding: var(--space-2) 0; display: flex; gap: var(--space-3); align-items: flex-start;">
+                                <i class="fa-solid fa-check" style="color: var(--color-success); margin-top: 4px;"></i>
+                                <span><strong>Project Work</strong> - Major project in final year on cutting-edge topics</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="card" data-animate="fade-in">
+                        <h3 style="color: var(--color-primary); margin-bottom: var(--space-4);">Learning Resources</h3>
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--space-4);">
+                            <div style="text-align: center; padding: var(--space-4); background: linear-gradient(135deg, rgba(15, 118, 110, 0.1), rgba(17, 94, 89, 0.1)); border-radius: var(--radius-lg);">
+                                <i class="fa-solid fa-book-open" style="font-size: var(--text-3xl); color: var(--color-primary); margin-bottom: var(--space-2);"></i>
+                                <h4 style="margin: var(--space-2) 0 0;">Online Courses</h4>
+                                <p style="font-size: var(--text-sm); margin: 0;">NPTEL, Coursera, Udemy</p>
+                            </div>
+                            <div style="text-align: center; padding: var(--space-4); background: linear-gradient(135deg, rgba(217, 119, 6, 0.1), rgba(245, 158, 11, 0.1)); border-radius: var(--radius-lg);">
+                                <i class="fa-solid fa-video" style="font-size: var(--text-3xl); color: var(--color-secondary); margin-bottom: var(--space-2);"></i>
+                                <h4 style="margin: var(--space-2) 0 0;">Video Lectures</h4>
+                                <p style="font-size: var(--text-sm); margin: 0;">YouTube, MIT OpenCourseWare</p>
+                            </div>
+                            <div style="text-align: center; padding: var(--space-4); background: linear-gradient(135deg, rgba(5, 150, 105, 0.1), rgba(4, 120, 87, 0.1)); border-radius: var(--radius-lg);">
+                                <i class="fa-solid fa-code" style="font-size: var(--text-3xl); color: var(--color-success); margin-bottom: var(--space-2);"></i>
+                                <h4 style="margin: var(--space-2) 0 0;">Coding Platforms</h4>
+                                <p style="font-size: var(--text-sm); margin: 0;">GitHub, HackerRank, LeetCode</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Student Achievements Section -->
+        <section class="section" style="background: var(--color-gray-light);">
+            <div class="container">
+                <div class="text-center" style="margin-bottom: var(--space-12);">
+                    <h2 data-animate="fade-in">Student Achievements</h2>
+                    <p style="max-width: 60ch; margin-inline: auto; color: var(--color-slate);">Our students excel in academics, competitions, and placements through dedicated learning and mentorship.</p>
+                </div>
+                
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: var(--space-6);">
+                    <div class="card text-center" data-animate="fade-in">
+                        <div style="width: 80px; height: 80px; background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark)); border-radius: 50%; display: grid; place-items: center; margin: 0 auto var(--space-4);">
+                            <i class="fa-solid fa-trophy" style="font-size: var(--text-3xl); color: white;"></i>
+                        </div>
+                        <h3>National Competitions</h3>
+                        <p>Students regularly participate and win awards in national level technical competitions and hackathons.</p>
+                    </div>
+                    
+                    <div class="card text-center" data-animate="fade-in">
+                        <div style="width: 80px; height: 80px; background: linear-gradient(135deg, var(--color-secondary), #f59e0b); border-radius: 50%; display: grid; place-items: center; margin: 0 auto var(--space-4);">
+                            <i class="fa-solid fa-star" style="font-size: var(--text-3xl); color: white;"></i>
+                        </div>
+                        <h3>GATE Exam Success</h3>
+                        <p>Excellent success rate in GATE exams with many students qualifying for top PSU jobs and M.Tech admissions.</p>
+                    </div>
+                    
+                    <div class="card text-center" data-animate="fade-in">
+                        <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #059669, #047857); border-radius: 50%; display: grid; place-items: center; margin: 0 auto var(--space-4);">
+                            <i class="fa-solid fa-briefcase" style="font-size: var(--text-3xl); color: white;"></i>
+                        </div>
+                        <h3>Industry Placements</h3>
+                        <p>95% placement rate with students placed in leading companies like TCS, Infosys, Cognizant, and startups.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- CTA Section -->
+        <section class="section" style="background: linear-gradient(135deg, var(--color-navy), var(--color-ink)); color: white; text-align: center;">
+            <div class="container-narrow">
+                <h2 style="color: white; margin-bottom: var(--space-4);" data-animate="fade-in">Join Our Engineering Community</h2>
+                <p style="color: rgba(255, 255, 255, 0.85); font-size: var(--text-lg); margin-bottom: var(--space-8);" data-animate="fade-in">Start your journey towards excellence in engineering education and innovation.</p>
+                <div style="display: flex; gap: var(--space-4); justify-content: center; flex-wrap: wrap;" data-animate="fade-in">
+                    <a href="admissions.html" class="btn btn-secondary">
+                        <i class="fa-solid fa-file-lines"></i>
+                        <span>Apply for Admission</span>
+                    </a>
+                    <a href="about.html#contact" class="btn btn-outline">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>Contact Us</span>
                     </a>
                 </div>
             </div>
         </section>
+        
     </main>
     
+    <!-- Footer Component -->
     <div id="footer-placeholder"></div>
     
+    <!-- Scripts -->
     <script src="js/professional.js"></script>
     <script>
-        fetch('includes/header.html').then(r => r.text()).then(d => {
-            document.getElementById('header-placeholder').innerHTML = d;
-            if (window.JCOET) window.JCOET.Navigation.init();
-        });
-        fetch('includes/footer.html').then(r => r.text()).then(d => {
-            document.getElementById('footer-placeholder').innerHTML = d;
-        });
+        // Load header and footer components
+        fetch('includes/header.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('header-placeholder').innerHTML = data;
+                // Reinitialize navigation after loading
+                if (window.JCOET && window.JCOET.Navigation) {
+                    window.JCOET.Navigation.init();
+                }
+            });
+        
+        fetch('includes/footer.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('footer-placeholder').innerHTML = data;
+            });
+        
+        // Initialize faculty management system
+        if (window.JCOET && window.JCOET.FacultyManager) {
+            window.JCOET.FacultyManager.init();
+        }
+        
+        // Render departments
+        const departmentsData = [
+            {
+                name: "Computer Engineering",
+                icon: "fa-laptop-code",
+                description: "Master the art of software development, AI, and cutting-edge technologies.",
+                link: "academics.html#computer",
+                color: "linear-gradient(135deg, var(--color-primary), var(--color-primary-dark))"
+            },
+            {
+                name: "Electronics & Telecommunication",
+                icon: "fa-microchip",
+                description: "Explore the world of circuits, communication systems, and IoT.",
+                link: "academics.html#entc",
+                color: "linear-gradient(135deg, var(--color-secondary), #f59e0b)"
+            },
+            {
+                name: "Electrical Engineering",
+                icon: "fa-bolt",
+                description: "Power the future with expertise in electrical systems and energy.",
+                link: "academics.html#electrical",
+                color: "linear-gradient(135deg, #059669, #047857)"
+            },
+            {
+                name: "Civil Engineering",
+                icon: "fa-building",
+                description: "Build the infrastructure of tomorrow with structural expertise.",
+                link: "academics.html#civil",
+                color: "linear-gradient(135deg, #dc2626, #b91c1c)"
+            },
+            {
+                name: "Mechanical Engineering",
+                icon: "fa-gears",
+                description: "Design, analyze, and manufacture mechanical systems.",
+                link: "academics.html#mechanical",
+                color: "linear-gradient(135deg, #7c3aed, #6d28d9)"
+            },
+            {
+                name: "AI & Data Science",
+                icon: "fa-brain",
+                description: "Harness the power of artificial intelligence and big data.",
+                link: "academics.html#aids",
+                color: "linear-gradient(135deg, #0284c7, #0369a1)"
+            }
+        ];
+        
+        const departmentsGrid = document.getElementById('departments-grid');
+        if (departmentsGrid) {
+            departmentsGrid.innerHTML = departmentsData.map(dept => `
+                <div class="card" data-animate="fade-in">
+                    <div style="width: 60px; height: 60px; background: ${dept.color}; border-radius: var(--radius-lg); display: grid; place-items: center; margin-bottom: var(--space-4);">
+                        <i class="fa-solid ${dept.icon}" style="font-size: var(--text-2xl); color: white;"></i>
+                    </div>
+                    <h3>${dept.name}</h3>
+                    <p>${dept.description}</p>
+                    <a href="${dept.link}" style="color: var(--color-primary); font-weight: 600; display: inline-flex; align-items: center; gap: var(--space-2); margin-top: var(--space-3);">
+                        Learn More <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            `).join('');
+        }
     </script>
 </body>
 </html>

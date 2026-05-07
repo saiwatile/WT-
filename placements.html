@@ -3,33 +3,724 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Placements | JCOET</title>
+    <meta name="description" content="Placements at JCOET - Explore placement statistics, top recruiters, and student success stories.">
+    <meta name="keywords" content="JCOET placements, recruitment, top recruiters, student placements, career">
+    
+    <title>Placements | JCOET - Jagadambha College of Engineering & Technology</title>
+    
     <link rel="icon" type="image/png" href="assets/Logo.png">
+    
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+    
+    <!-- Professional Stylesheet -->
     <link rel="stylesheet" href="css/professional.css">
+    
+    <style>
+        /* Placements-specific styles for animations */
+        @keyframes countUp {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .stat-counter {
+            animation: countUp var(--transition-slow) ease-out forwards;
+        }
+    </style>
 </head>
 <body>
+    
+    <!-- Header Component -->
     <div id="header-placeholder"></div>
+    
+    <!-- Main Content -->
     <main id="main-content">
-        <section class="section" style="min-height: 70vh; display: flex; align-items: center;">
-            <div class="container text-center">
-                <div style="max-width: 600px; margin: 0 auto;">
-                    <i class="fa-solid fa-briefcase" style="font-size: 5rem; color: var(--color-secondary); margin-bottom: var(--space-6);"></i>
-                    <h1>Placements</h1>
-                    <p style="font-size: var(--text-lg); color: var(--color-slate); margin-bottom: var(--space-8);">This page is being updated with our new professional design. Check back soon!</p>
-                    <a href="index.html" class="btn btn-primary"><i class="fa-solid fa-home"></i><span>Back to Home</span></a>
+        
+        <!-- Hero Section -->
+        <section class="hero" aria-label="Placements at JCOET">
+            <div class="container">
+                <div class="hero-grid">
+                    <div class="hero-copy" data-animate="fade-in">
+                        <h1>Career Excellence Through <span style="color: var(--color-secondary);">Strategic Placements</span></h1>
+                        <p class="hero-tagline">Opportunities with India's Leading Companies</p>
+                        <p>JCOET has established strong relationships with premier organizations, opening doors for our graduates to start fulfilling careers in their chosen fields.</p>
+                        <div style="display: flex; gap: var(--space-4); margin-top: var(--space-8); flex-wrap: wrap;">
+                            <a href="#statistics" class="btn btn-primary">View Statistics</a>
+                            <a href="#success-stories" class="btn btn-secondary">Success Stories</a>
+                        </div>
+                    </div>
+                    <div class="hero-visual" data-animate="slide-in-left">
+                        <div style="position: relative; width: 100%; max-width: 500px;">
+                            <div style="width: 100%; aspect-ratio: 1; background: linear-gradient(135deg, var(--color-secondary), #f59e0b); border-radius: var(--radius-2xl); display: grid; place-items: center; box-shadow: var(--shadow-2xl);">
+                                <i class="fa-solid fa-briefcase" style="font-size: 8rem; color: rgba(255, 255, 255, 0.3);"></i>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
+        
+        <!-- Placement Statistics Section -->
+        <section class="section" id="statistics" aria-label="Placement Statistics">
+            <div class="container">
+                <div class="text-center" style="margin-bottom: var(--space-12);">
+                    <h2 data-animate="fade-in">Placement Achievements</h2>
+                    <p style="max-width: 60ch; margin-inline: auto; color: var(--color-slate);">Our students have secured opportunities with leading organizations across various sectors.</p>
+                </div>
+                
+                <!-- Statistics Grid -->
+                <div class="placement-stats" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--space-8); margin-bottom: var(--space-12);">
+                    <!-- Placement Rate -->
+                    <div class="stat-card" data-animate="fade-in">
+                        <div class="stat-icon">
+                            <i class="fa-solid fa-chart-pie"></i>
+                        </div>
+                        <div class="stat-content">
+                            <div class="stat-number" data-target="95">0</div>
+                            <div class="stat-label">Placement Rate</div>
+                            <div class="stat-suffix">%</div>
+                        </div>
+                    </div>
+                    
+                    <!-- Highest Package -->
+                    <div class="stat-card" data-animate="fade-in">
+                        <div class="stat-icon">
+                            <i class="fa-solid fa-trophy"></i>
+                        </div>
+                        <div class="stat-content">
+                            <div class="stat-number" data-target="45">0</div>
+                            <div class="stat-label">Highest Package</div>
+                            <div class="stat-suffix">LPA</div>
+                        </div>
+                    </div>
+                    
+                    <!-- Average Package -->
+                    <div class="stat-card" data-animate="fade-in">
+                        <div class="stat-icon">
+                            <i class="fa-solid fa-coins"></i>
+                        </div>
+                        <div class="stat-content">
+                            <div class="stat-number" data-target="12">0</div>
+                            <div class="stat-label">Average Package</div>
+                            <div class="stat-suffix">LPA</div>
+                        </div>
+                    </div>
+                    
+                    <!-- Number of Recruiters -->
+                    <div class="stat-card" data-animate="fade-in">
+                        <div class="stat-icon">
+                            <i class="fa-solid fa-handshake"></i>
+                        </div>
+                        <div class="stat-content">
+                            <div class="stat-number" data-target="85">0</div>
+                            <div class="stat-label">Recruiters</div>
+                            <div class="stat-suffix">+</div>
+                        </div>
+                    </div>
+                    
+                    <!-- Internship Opportunities -->
+                    <div class="stat-card" data-animate="fade-in">
+                        <div class="stat-icon">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+                        <div class="stat-content">
+                            <div class="stat-number" data-target="120">0</div>
+                            <div class="stat-label">Internships</div>
+                            <div class="stat-suffix">+</div>
+                        </div>
+                    </div>
+                    
+                    <!-- Job Offers -->
+                    <div class="stat-card" data-animate="fade-in">
+                        <div class="stat-icon">
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <div class="stat-content">
+                            <div class="stat-number" data-target="450">0</div>
+                            <div class="stat-label">Job Offers</div>
+                            <div class="stat-suffix">+</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Top Recruiters Section -->
+        <section class="section" style="background: var(--color-gray-light);" aria-label="Top Recruiters">
+            <div class="container">
+                <div class="text-center" style="margin-bottom: var(--space-12);">
+                    <h2 data-animate="fade-in">Our Top Recruiters</h2>
+                    <p style="max-width: 60ch; margin-inline: auto; color: var(--color-slate);">Our graduates are recruited by industry leaders across IT, consulting, manufacturing, and service sectors.</p>
+                </div>
+                
+                <!-- Recruiters Grid -->
+                <div class="recruiters-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: var(--space-8); align-items: center;">
+                    <!-- TCS -->
+                    <div class="recruiter-card" data-animate="fade-in">
+                        <div class="recruiter-logo">
+                            <i class="fa-brands fa-windows" style="font-size: 3rem;"></i>
+                        </div>
+                        <p style="text-align: center; margin-top: var(--space-4); font-weight: 600;">Tata Consultancy Services</p>
+                    </div>
+                    
+                    <!-- Infosys -->
+                    <div class="recruiter-card" data-animate="fade-in">
+                        <div class="recruiter-logo">
+                            <i class="fa-brands fa-java" style="font-size: 3rem; color: var(--color-primary);"></i>
+                        </div>
+                        <p style="text-align: center; margin-top: var(--space-4); font-weight: 600;">Infosys</p>
+                    </div>
+                    
+                    <!-- Wipro -->
+                    <div class="recruiter-card" data-animate="fade-in">
+                        <div class="recruiter-logo">
+                            <i class="fa-brands fa-codepen" style="font-size: 3rem; color: var(--color-secondary);"></i>
+                        </div>
+                        <p style="text-align: center; margin-top: var(--space-4); font-weight: 600;">Wipro</p>
+                    </div>
+                    
+                    <!-- Cognizant -->
+                    <div class="recruiter-card" data-animate="fade-in">
+                        <div class="recruiter-logo">
+                            <i class="fa-solid fa-network-wired" style="font-size: 3rem; color: var(--color-accent);"></i>
+                        </div>
+                        <p style="text-align: center; margin-top: var(--space-4); font-weight: 600;">Cognizant</p>
+                    </div>
+                    
+                    <!-- Capgemini -->
+                    <div class="recruiter-card" data-animate="fade-in">
+                        <div class="recruiter-logo">
+                            <i class="fa-solid fa-cube" style="font-size: 3rem; color: #0066cc;"></i>
+                        </div>
+                        <p style="text-align: center; margin-top: var(--space-4); font-weight: 600;">Capgemini</p>
+                    </div>
+                    
+                    <!-- Accenture -->
+                    <div class="recruiter-card" data-animate="fade-in">
+                        <div class="recruiter-logo">
+                            <i class="fa-solid fa-rocket" style="font-size: 3rem; color: #cc0000;"></i>
+                        </div>
+                        <p style="text-align: center; margin-top: var(--space-4); font-weight: 600;">Accenture</p>
+                    </div>
+                    
+                    <!-- Tech Mahindra -->
+                    <div class="recruiter-card" data-animate="fade-in">
+                        <div class="recruiter-logo">
+                            <i class="fa-solid fa-microchip" style="font-size: 3rem; color: #666666;"></i>
+                        </div>
+                        <p style="text-align: center; margin-top: var(--space-4); font-weight: 600;">Tech Mahindra</p>
+                    </div>
+                    
+                    <!-- HCL -->
+                    <div class="recruiter-card" data-animate="fade-in">
+                        <div class="recruiter-logo">
+                            <i class="fa-solid fa-server" style="font-size: 3rem; color: #0099cc;"></i>
+                        </div>
+                        <p style="text-align: center; margin-top: var(--space-4); font-weight: 600;">HCL Technologies</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Placement Process Timeline -->
+        <section class="section" aria-label="Placement Process">
+            <div class="container">
+                <div class="text-center" style="margin-bottom: var(--space-12);">
+                    <h2 data-animate="fade-in">Our Placement Process</h2>
+                    <p style="max-width: 60ch; margin-inline: auto; color: var(--color-slate);">A structured and transparent process ensuring fair opportunities for all students.</p>
+                </div>
+                
+                <!-- Timeline -->
+                <div class="placement-timeline">
+                    <!-- Step 1: Registration -->
+                    <div class="timeline-item" data-animate="fade-in">
+                        <div class="timeline-marker">
+                            <div class="timeline-icon">
+                                <i class="fa-solid fa-pen-clip"></i>
+                            </div>
+                            <div class="timeline-number">1</div>
+                        </div>
+                        <div class="timeline-content">
+                            <h3>Registration</h3>
+                            <p>Students register with complete profile, resume, and academic details. Companies review profiles and shortlist candidates.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 2: Aptitude Test -->
+                    <div class="timeline-item" data-animate="fade-in">
+                        <div class="timeline-marker">
+                            <div class="timeline-icon">
+                                <i class="fa-solid fa-brain"></i>
+                            </div>
+                            <div class="timeline-number">2</div>
+                        </div>
+                        <div class="timeline-content">
+                            <h3>Aptitude Test</h3>
+                            <p>Online aptitude test assessing quantitative, reasoning, and English language skills. High scorers advance to technical rounds.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 3: Technical Interview -->
+                    <div class="timeline-item" data-animate="fade-in">
+                        <div class="timeline-marker">
+                            <div class="timeline-icon">
+                                <i class="fa-solid fa-code"></i>
+                            </div>
+                            <div class="timeline-number">3</div>
+                        </div>
+                        <div class="timeline-content">
+                            <h3>Technical Interview</h3>
+                            <p>In-depth discussion on core subjects, programming skills, problem-solving abilities, and technical knowledge specific to the role.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 4: HR Interview -->
+                    <div class="timeline-item" data-animate="fade-in">
+                        <div class="timeline-marker">
+                            <div class="timeline-icon">
+                                <i class="fa-solid fa-handshake"></i>
+                            </div>
+                            <div class="timeline-number">4</div>
+                        </div>
+                        <div class="timeline-content">
+                            <h3>HR Interview</h3>
+                            <p>Assessment of communication skills, personality traits, cultural fit, and interpersonal abilities with the organization.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 5: Final Selection -->
+                    <div class="timeline-item" data-animate="fade-in">
+                        <div class="timeline-marker">
+                            <div class="timeline-icon">
+                                <i class="fa-solid fa-check"></i>
+                            </div>
+                            <div class="timeline-number">5</div>
+                        </div>
+                        <div class="timeline-content">
+                            <h3>Final Selection</h3>
+                            <p>Selected candidates receive offer letters with package details. Background verification and onboarding process initiated.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Student Success Stories -->
+        <section class="section" style="background: var(--color-gray-light);" id="success-stories" aria-label="Student Success Stories">
+            <div class="container">
+                <div class="text-center" style="margin-bottom: var(--space-12);">
+                    <h2 data-animate="fade-in">Student Success Stories</h2>
+                    <p style="max-width: 60ch; margin-inline: auto; color: var(--color-slate);">Hear from our alumni about their career journey and placement success.</p>
+                </div>
+                
+                <!-- Success Stories Grid -->
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--space-8);">
+                    <!-- Story 1 -->
+                    <div class="success-story-card" data-animate="fade-in">
+                        <div class="story-avatar">
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+                        <div class="story-content">
+                            <h3>Rahul Sharma</h3>
+                            <p class="story-meta">Computer Engineering | TCS | <strong>18 LPA</strong></p>
+                            <p class="story-quote">"The placement cell provided excellent guidance throughout the recruitment process. The mock interviews and aptitude training really boosted my confidence."</p>
+                            <div class="story-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Story 2 -->
+                    <div class="success-story-card" data-animate="fade-in">
+                        <div class="story-avatar">
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+                        <div class="story-content">
+                            <h3>Priya Patel</h3>
+                            <p class="story-meta">Electronics Engineering | Infosys | <strong>16 LPA</strong></p>
+                            <p class="story-quote">"JCOET's curriculum perfectly aligned with industry needs. The internship opportunities and industry interactions prepared me for real-world challenges."</p>
+                            <div class="story-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Story 3 -->
+                    <div class="success-story-card" data-animate="fade-in">
+                        <div class="story-avatar">
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+                        <div class="story-content">
+                            <h3>Amit Kumar</h3>
+                            <p class="story-meta">Mechanical Engineering | Wipro | <strong>14 LPA</strong></p>
+                            <p class="story-quote">"The faculty's mentorship and the collaborative learning environment at JCOET were instrumental in my development as an engineer."</p>
+                            <div class="story-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Story 4 -->
+                    <div class="success-story-card" data-animate="fade-in">
+                        <div class="story-avatar">
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+                        <div class="story-content">
+                            <h3>Neha Singh</h3>
+                            <p class="story-meta">AI & Data Science | Capgemini | <strong>20 LPA</strong></p>
+                            <p class="story-quote">"The AI & Data Science program at JCOET is cutting-edge. I received multiple offers and chose Capgemini for their innovation team."</p>
+                            <div class="story-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Story 5 -->
+                    <div class="success-story-card" data-animate="fade-in">
+                        <div class="story-avatar">
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+                        <div class="story-content">
+                            <h3>Vikram Desai</h3>
+                            <p class="story-meta">Civil Engineering | Tech Mahindra | <strong>12 LPA</strong></p>
+                            <p class="story-quote">"From internship to full-time role, JCOET provided all the support I needed. The placement team was always there to guide us."</p>
+                            <div class="story-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Story 6 -->
+                    <div class="success-story-card" data-animate="fade-in">
+                        <div class="story-avatar">
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+                        <div class="story-content">
+                            <h3>Sneha Gupta</h3>
+                            <p class="story-meta">Electrical Engineering | HCL | <strong>15 LPA</strong></p>
+                            <p class="story-quote">"The placement process was transparent and well-organized. I'm grateful for the opportunities JCOET provided during my academic journey."</p>
+                            <div class="story-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Training & Development Section -->
+        <section class="section" aria-label="Training and Development">
+            <div class="container">
+                <div class="text-center" style="margin-bottom: var(--space-12);">
+                    <h2 data-animate="fade-in">Training & Skill Development</h2>
+                    <p style="max-width: 60ch; margin-inline: auto; color: var(--color-slate);">Comprehensive programs to prepare students for industry placement and career growth.</p>
+                </div>
+                
+                <!-- Training Programs Grid -->
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: var(--space-8);">
+                    <!-- Aptitude Training -->
+                    <div class="training-card" data-animate="fade-in">
+                        <div class="training-icon">
+                            <i class="fa-solid fa-calculator"></i>
+                        </div>
+                        <h3>Aptitude Training</h3>
+                        <p>Quantitative reasoning, logical analysis, and verbal ability sessions with regular mock tests and feedback.</p>
+                        <ul style="list-style: none; margin-top: var(--space-4); color: var(--color-slate); font-size: var(--text-sm);">
+                            <li><i class="fa-solid fa-check" style="color: var(--color-primary); margin-right: var(--space-2);"></i>Weekly Classes</li>
+                            <li><i class="fa-solid fa-check" style="color: var(--color-primary); margin-right: var(--space-2);"></i>Mock Tests</li>
+                            <li><i class="fa-solid fa-check" style="color: var(--color-primary); margin-right: var(--space-2);"></i>Personalized Coaching</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Soft Skills -->
+                    <div class="training-card" data-animate="fade-in">
+                        <div class="training-icon">
+                            <i class="fa-solid fa-microphone"></i>
+                        </div>
+                        <h3>Soft Skills</h3>
+                        <p>Communication, presentation, leadership, and interpersonal skills development through interactive workshops.</p>
+                        <ul style="list-style: none; margin-top: var(--space-4); color: var(--color-slate); font-size: var(--text-sm);">
+                            <li><i class="fa-solid fa-check" style="color: var(--color-primary); margin-right: var(--space-2);"></i>Public Speaking</li>
+                            <li><i class="fa-solid fa-check" style="color: var(--color-primary); margin-right: var(--space-2);"></i>Personality Development</li>
+                            <li><i class="fa-solid fa-check" style="color: var(--color-primary); margin-right: var(--space-2);"></i>Group Discussions</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Mock Interviews -->
+                    <div class="training-card" data-animate="fade-in">
+                        <div class="training-icon">
+                            <i class="fa-solid fa-person-circle-check"></i>
+                        </div>
+                        <h3>Mock Interviews</h3>
+                        <p>One-on-one mock technical and HR interviews with industry professionals and placement officers.</p>
+                        <ul style="list-style: none; margin-top: var(--space-4); color: var(--color-slate); font-size: var(--text-sm);">
+                            <li><i class="fa-solid fa-check" style="color: var(--color-primary); margin-right: var(--space-2);"></i>Technical Rounds</li>
+                            <li><i class="fa-solid fa-check" style="color: var(--color-primary); margin-right: var(--space-2);"></i>HR Rounds</li>
+                            <li><i class="fa-solid fa-check" style="color: var(--color-primary); margin-right: var(--space-2);"></i>Feedback Sessions</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Coding Preparation -->
+                    <div class="training-card" data-animate="fade-in">
+                        <div class="training-icon">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+                        <h3>Coding Preparation</h3>
+                        <p>Data structures, algorithms, and coding challenges using competitive programming platforms.</p>
+                        <ul style="list-style: none; margin-top: var(--space-4); color: var(--color-slate); font-size: var(--text-sm);">
+                            <li><i class="fa-solid fa-check" style="color: var(--color-primary); margin-right: var(--space-2);"></i>DSA Training</li>
+                            <li><i class="fa-solid fa-check" style="color: var(--color-primary); margin-right: var(--space-2);"></i>Coding Contests</li>
+                            <li><i class="fa-solid fa-check" style="color: var(--color-primary); margin-right: var(--space-2);"></i>Problem Solving</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Industry Workshops -->
+                    <div class="training-card" data-animate="fade-in">
+                        <div class="training-icon">
+                            <i class="fa-solid fa-industry"></i>
+                        </div>
+                        <h3>Industry Workshops</h3>
+                        <p>Technical workshops led by industry experts covering latest technologies and real-world applications.</p>
+                        <ul style="list-style: none; margin-top: var(--space-4); color: var(--color-slate); font-size: var(--text-sm);">
+                            <li><i class="fa-solid fa-check" style="color: var(--color-primary); margin-right: var(--space-2);"></i>Cloud Computing</li>
+                            <li><i class="fa-solid fa-check" style="color: var(--color-primary); margin-right: var(--space-2);"></i>AI & ML</li>
+                            <li><i class="fa-solid fa-check" style="color: var(--color-primary); margin-right: var(--space-2);"></i>Web Development</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Resume Building -->
+                    <div class="training-card" data-animate="fade-in">
+                        <div class="training-icon">
+                            <i class="fa-solid fa-file-lines"></i>
+                        </div>
+                        <h3>Resume Building</h3>
+                        <p>Professional resume writing guidance with industry-standard formats and ATS optimization.</p>
+                        <ul style="list-style: none; margin-top: var(--space-4); color: var(--color-slate); font-size: var(--text-sm);">
+                            <li><i class="fa-solid fa-check" style="color: var(--color-primary); margin-right: var(--space-2);"></i>Resume Templates</li>
+                            <li><i class="fa-solid fa-check" style="color: var(--color-primary); margin-right: var(--space-2);"></i>One-on-One Review</li>
+                            <li><i class="fa-solid fa-check" style="color: var(--color-primary); margin-right: var(--space-2);"></i>LinkedIn Optimization</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Internship Opportunities Section -->
+        <section class="section" style="background: var(--color-gray-light);" aria-label="Internship Opportunities">
+            <div class="container">
+                <div class="text-center" style="margin-bottom: var(--space-12);">
+                    <h2 data-animate="fade-in">Internship Opportunities</h2>
+                    <p style="max-width: 60ch; margin-inline: auto; color: var(--color-slate);">Gain practical experience through industry internships during your academic journey.</p>
+                </div>
+                
+                <!-- Internship Benefits Grid -->
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: var(--space-8);">
+                    <!-- Benefit 1 -->
+                    <div class="benefit-card" data-animate="fade-in">
+                        <div style="display: flex; align-items: center; gap: var(--space-4); margin-bottom: var(--space-6);">
+                            <div style="width: 60px; height: 60px; background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark)); border-radius: var(--radius-lg); display: grid; place-items: center;">
+                                <i class="fa-solid fa-briefcase" style="color: white; font-size: 1.5rem;"></i>
+                            </div>
+                            <h3 style="margin: 0;">Diverse Sectors</h3>
+                        </div>
+                        <p>Internships across IT, consulting, manufacturing, finance, and other sectors to match your interests.</p>
+                    </div>
+                    
+                    <!-- Benefit 2 -->
+                    <div class="benefit-card" data-animate="fade-in">
+                        <div style="display: flex; align-items: center; gap: var(--space-4); margin-bottom: var(--space-6);">
+                            <div style="width: 60px; height: 60px; background: linear-gradient(135deg, var(--color-secondary), #f59e0b); border-radius: var(--radius-lg); display: grid; place-items: center;">
+                                <i class="fa-solid fa-coins" style="color: white; font-size: 1.5rem;"></i>
+                            </div>
+                            <h3 style="margin: 0;">Paid Internships</h3>
+                        </div>
+                        <p>Most internships are paid, ranging from ₹10,000 to ₹50,000+ per month depending on role and company.</p>
+                    </div>
+                    
+                    <!-- Benefit 3 -->
+                    <div class="benefit-card" data-animate="fade-in">
+                        <div style="display: flex; align-items: center; gap: var(--space-4); margin-bottom: var(--space-6);">
+                            <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #059669, #10b981); border-radius: var(--radius-lg); display: grid; place-items: center;">
+                                <i class="fa-solid fa-chart-line" style="color: white; font-size: 1.5rem;"></i>
+                            </div>
+                            <h3 style="margin: 0;">Skill Development</h3>
+                        </div>
+                        <p>Hands-on experience with real projects, mentorship from professionals, and rapid skill development.</p>
+                    </div>
+                    
+                    <!-- Benefit 4 -->
+                    <div class="benefit-card" data-animate="fade-in">
+                        <div style="display: flex; align-items: center; gap: var(--space-4); margin-bottom: var(--space-6);">
+                            <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #0284c7, #38bdf8); border-radius: var(--radius-lg); display: grid; place-items: center;">
+                                <i class="fa-solid fa-star" style="color: white; font-size: 1.5rem;"></i>
+                            </div>
+                            <h3 style="margin: 0;">Placement Advantage</h3>
+                        </div>
+                        <p>Internships often lead to full-time offers. 40% of our interns receive pre-placement offers from their companies.</p>
+                    </div>
+                    
+                    <!-- Benefit 5 -->
+                    <div class="benefit-card" data-animate="fade-in">
+                        <div style="display: flex; align-items: center; gap: var(--space-4); margin-bottom: var(--space-6);">
+                            <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #7c3aed, #a78bfa); border-radius: var(--radius-lg); display: grid; place-items: center;">
+                                <i class="fa-solid fa-network-wired" style="color: white; font-size: 1.5rem;"></i>
+                            </div>
+                            <h3 style="margin: 0;">Networking</h3>
+                        </div>
+                        <p>Build professional connections, learn industry practices, and expand your career network.</p>
+                    </div>
+                    
+                    <!-- Benefit 6 -->
+                    <div class="benefit-card" data-animate="fade-in">
+                        <div style="display: flex; align-items: center; gap: var(--space-4); margin-bottom: var(--space-6);">
+                            <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #dc2626, #ef4444); border-radius: var(--radius-lg); display: grid; place-items: center;">
+                                <i class="fa-solid fa-award" style="color: white; font-size: 1.5rem;"></i>
+                            </div>
+                            <h3 style="margin: 0;">Certificate & Credit</h3>
+                        </div>
+                        <p>Official internship certificates and academic credits that boost your resume and transcript.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Placement Officer Message -->
+        <section class="section" aria-label="Placement Officer Message">
+            <div class="container">
+                <div class="placement-officer-card">
+                    <div style="display: grid; grid-template-columns: auto 1fr; gap: var(--space-8); align-items: center;">
+                        <div style="width: 120px; height: 120px; background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark)); border-radius: var(--radius-full); display: grid; place-items: center;">
+                            <i class="fa-solid fa-user-tie" style="font-size: 4rem; color: white;"></i>
+                        </div>
+                        <div>
+                            <h3 style="margin-top: 0;">Dr. Anuja Deshmukh</h3>
+                            <p style="color: var(--color-secondary); font-weight: 600; margin-bottom: var(--space-6);">Director of Placements, JCOET</p>
+                            <p style="font-style: italic; color: var(--color-slate); line-height: 1.8;">"At JCOET, we believe placements are not just about landing a job, but launching a career. Our dedicated placement cell works tirelessly to create opportunities that match student aspirations with industry needs. With 95% placement rate and partnerships with 85+ leading organizations, we're proud of our track record. We invest in comprehensive training programs, maintain strong recruiter relationships, and provide personalized guidance to ensure every student gets the best opportunity to excel in their chosen field."</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- CTA Section -->
+        <section class="section" style="background: linear-gradient(135deg, var(--color-navy), var(--color-primary-dark)); color: white; text-align: center;">
+            <div class="container">
+                <h2 style="color: white; margin-bottom: var(--space-6);">Ready to Start Your Career Journey?</h2>
+                <p style="color: rgba(255, 255, 255, 0.9); max-width: 60ch; margin-inline: auto; margin-bottom: var(--space-8); font-size: var(--text-lg);">Join JCOET and access the best career opportunities with India's leading companies.</p>
+                <div style="display: flex; gap: var(--space-4); justify-content: center; flex-wrap: wrap;">
+                    <a href="admissions.html" class="btn btn-light">Apply Now</a>
+                    <a href="#" class="btn btn-secondary">Contact Placement Cell</a>
+                </div>
+            </div>
+        </section>
+        
     </main>
+    
+    <!-- Footer Component -->
     <div id="footer-placeholder"></div>
-    <script src="js/professional.js"></script>
+    
+    <!-- Scripts -->
     <script>
-        fetch('includes/header.html').then(r => r.text()).then(d => {document.getElementById('header-placeholder').innerHTML = d; if (window.JCOET) window.JCOET.Navigation.init();});
-        fetch('includes/footer.html').then(r => r.text()).then(d => {document.getElementById('footer-placeholder').innerHTML = d;});
+        // Load header and footer components
+        fetch('includes/header.html')
+            .then(response => response.text())
+            .then(html => document.getElementById('header-placeholder').innerHTML = html)
+            .then(() => {
+                // Initialize navigation after header is loaded
+                if (window.JCOET && window.JCOET.Navigation) {
+                    window.JCOET.Navigation.init();
+                }
+            });
+        
+        fetch('includes/footer.html')
+            .then(response => response.text())
+            .then(html => document.getElementById('footer-placeholder').innerHTML = html);
+        
+        // Animated Counter Function
+        function animateCounter(element, target) {
+            const duration = 2000; // 2 seconds
+            const startTime = Date.now();
+            const start = 0;
+            
+            function update() {
+                const elapsed = Date.now() - startTime;
+                const progress = Math.min(elapsed / duration, 1);
+                const value = Math.floor(start + (target - start) * progress);
+                
+                element.textContent = value;
+                
+                if (progress < 1) {
+                    requestAnimationFrame(update);
+                } else {
+                    element.textContent = target;
+                }
+            }
+            
+            update();
+        }
+        
+        // Intersection Observer for counters
+        const counters = document.querySelectorAll('.stat-number');
+        const observerOptions = {
+            threshold: 0.5,
+            rootMargin: '0px'
+        };
+        
+        const countObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting && !entry.target.classList.contains('animated')) {
+                    const target = parseInt(entry.target.dataset.target);
+                    animateCounter(entry.target, target);
+                    entry.target.classList.add('animated');
+                }
+            });
+        }, observerOptions);
+        
+        counters.forEach(counter => {
+            countObserver.observe(counter);
+        });
+        
+        // Initialize application when DOM is ready
+        document.addEventListener('DOMContentLoaded', () => {
+            if (window.JCOET && window.JCOET.Animations) {
+                window.JCOET.Animations.init();
+            }
+        });
     </script>
 </body>
 </html>

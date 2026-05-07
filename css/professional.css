@@ -771,3 +771,627 @@ button {
         --color-secondary: #b45309;
     }
 }
+
+/* ========================================
+   14. FACULTY MANAGEMENT SYSTEM
+   ======================================== */
+
+/* Faculty Search Input */
+.faculty-search {
+    padding: var(--space-3) var(--space-4);
+    border: 2px solid rgba(15, 23, 42, 0.15);
+    border-radius: var(--radius-md);
+    font-family: inherit;
+    font-size: var(--text-base);
+    transition: all var(--transition-fast);
+    background: var(--color-white);
+}
+
+.faculty-search:focus {
+    outline: none;
+    border-color: var(--color-secondary);
+    box-shadow: 0 0 0 3px rgba(217, 119, 6, 0.1);
+}
+
+/* Department Filter Dropdown */
+.department-filter {
+    padding: var(--space-3) var(--space-4);
+    border: 2px solid rgba(15, 23, 42, 0.15);
+    border-radius: var(--radius-md);
+    font-family: inherit;
+    font-size: var(--text-base);
+    transition: all var(--transition-fast);
+    background: var(--color-white);
+    color: var(--color-navy);
+    cursor: pointer;
+    appearance: none;
+    padding-right: var(--space-10);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%230f766e' d='M1 4l5 5 5-5'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right var(--space-3) center;
+    padding-right: var(--space-10);
+}
+
+.department-filter:focus {
+    outline: none;
+    border-color: var(--color-secondary);
+    box-shadow: 0 0 0 3px rgba(217, 119, 6, 0.1);
+}
+
+/* Faculty Card */
+.faculty-card {
+    background: var(--color-white);
+    border-radius: var(--radius-xl);
+    padding: var(--space-6);
+    box-shadow: var(--shadow-lg);
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    transition: all var(--transition-base);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.faculty-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-2xl);
+}
+
+.faculty-avatar {
+    width: 100%;
+    aspect-ratio: 1;
+    border-radius: var(--radius-lg);
+    background: linear-gradient(135deg, rgba(15, 118, 110, 0.1), rgba(217, 119, 6, 0.1));
+    display: grid;
+    place-items: center;
+    margin-bottom: var(--space-4);
+    overflow: hidden;
+}
+
+.faculty-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.faculty-avatar-placeholder {
+    font-size: 3rem;
+    color: var(--color-primary);
+    opacity: 0.5;
+}
+
+.faculty-name {
+    font-family: var(--font-display);
+    font-size: var(--text-xl);
+    color: var(--color-navy);
+    margin-bottom: var(--space-1);
+    font-weight: 700;
+}
+
+.faculty-designation {
+    color: var(--color-secondary);
+    font-weight: 700;
+    font-size: var(--text-base);
+    margin-bottom: var(--space-2);
+}
+
+.faculty-department {
+    background: linear-gradient(135deg, rgba(15, 118, 110, 0.1), rgba(15, 118, 110, 0.05));
+    color: var(--color-primary);
+    padding: var(--space-2) var(--space-3);
+    border-radius: var(--radius-md);
+    font-size: var(--text-sm);
+    font-weight: 600;
+    display: inline-block;
+    margin-bottom: var(--space-3);
+}
+
+.faculty-info {
+    flex-grow: 1;
+}
+
+.faculty-specialization {
+    color: var(--color-slate);
+    font-size: var(--text-sm);
+    margin-bottom: var(--space-3);
+    font-weight: 500;
+}
+
+.faculty-experience {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    color: var(--color-slate);
+    font-size: var(--text-sm);
+    margin-bottom: var(--space-3);
+}
+
+.faculty-experience i {
+    color: var(--color-secondary);
+    font-size: 0.9rem;
+}
+
+.faculty-contact {
+    margin-top: var(--space-4);
+    padding-top: var(--space-4);
+    border-top: 1px solid rgba(15, 23, 42, 0.08);
+}
+
+.faculty-email {
+    color: var(--color-primary);
+    font-size: var(--text-sm);
+    word-break: break-all;
+    transition: color var(--transition-fast);
+}
+
+.faculty-email:hover {
+    color: var(--color-primary-dark);
+}
+
+/* Faculty Grid Loading State */
+.faculty-card-skeleton {
+    background: linear-gradient(90deg, var(--color-gray-light), #ffffff, var(--color-gray-light));
+    background-size: 200% 100%;
+    animation: loading 1.5s infinite;
+}
+
+@keyframes loading {
+    0% {
+        background-position: 200% 0;
+    }
+    100% {
+        background-position: -200% 0;
+    }
+}
+
+/* Department Grid */
+.department-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: var(--space-6);
+}
+
+.department-card {
+    background: var(--color-white);
+    border-radius: var(--radius-xl);
+    padding: var(--space-6);
+    box-shadow: var(--shadow-lg);
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    transition: all var(--transition-base);
+}
+
+.department-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-2xl);
+}
+
+.department-card h3 {
+    color: var(--color-navy);
+    margin-bottom: var(--space-3);
+}
+
+.department-card p {
+    color: var(--color-slate);
+    margin-bottom: 0;
+}
+
+/* Empty State Message */
+.empty-state {
+    text-align: center;
+    padding: var(--space-12);
+    border-radius: var(--radius-xl);
+    background: linear-gradient(135deg, rgba(217, 119, 6, 0.05), rgba(15, 118, 110, 0.05));
+}
+
+.empty-state i {
+    font-size: 3rem;
+    color: var(--color-secondary);
+    margin-bottom: var(--space-4);
+    opacity: 0.5;
+}
+
+.empty-state h3 {
+    color: var(--color-navy);
+    margin-bottom: var(--space-2);
+}
+
+.empty-state p {
+    color: var(--color-slate);
+    margin-bottom: 0;
+}
+
+/* ========================================
+   15. PLACEMENTS PAGE STYLES
+   ======================================== */
+
+/* Placement Statistics Cards */
+.stat-card {
+    background: var(--color-white);
+    border-radius: var(--radius-xl);
+    padding: var(--space-8);
+    box-shadow: var(--shadow-lg);
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    transition: all var(--transition-base);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.stat-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--color-primary), var(--color-secondary));
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-2xl);
+}
+
+.stat-icon {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, rgba(15, 118, 110, 0.1), rgba(217, 119, 6, 0.1));
+    border-radius: var(--radius-xl);
+    display: grid;
+    place-items: center;
+    margin-bottom: var(--space-4);
+    font-size: 2rem;
+    color: var(--color-primary);
+    transition: all var(--transition-base);
+}
+
+.stat-card:hover .stat-icon {
+    background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark));
+    color: white;
+    transform: scale(1.1);
+}
+
+.stat-content {
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: var(--space-2);
+    margin-bottom: var(--space-3);
+}
+
+.stat-number {
+    font-family: var(--font-display);
+    font-size: var(--text-4xl);
+    font-weight: 800;
+    color: var(--color-navy);
+}
+
+.stat-suffix {
+    font-size: var(--text-xl);
+    color: var(--color-secondary);
+    font-weight: 700;
+}
+
+.stat-label {
+    color: var(--color-slate);
+    font-weight: 600;
+    font-size: var(--text-base);
+}
+
+/* Recruiter Cards */
+.recruiter-card {
+    background: var(--color-white);
+    border-radius: var(--radius-xl);
+    padding: var(--space-8);
+    box-shadow: var(--shadow-lg);
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    transition: all var(--transition-base);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 200px;
+}
+
+.recruiter-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-2xl);
+}
+
+.recruiter-logo {
+    display: grid;
+    place-items: center;
+    width: 100%;
+    margin-bottom: var(--space-4);
+    transition: all var(--transition-base);
+}
+
+.recruiter-card:hover .recruiter-logo {
+    transform: scale(1.15);
+}
+
+.recruiter-card p {
+    text-align: center;
+    color: var(--color-navy);
+    font-weight: 700;
+    margin: 0;
+    font-size: var(--text-sm);
+}
+
+/* Placement Process Timeline */
+.placement-timeline {
+    position: relative;
+    padding-block: var(--space-12);
+}
+
+.placement-timeline::before {
+    content: '';
+    position: absolute;
+    top: 40px;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--color-primary), var(--color-secondary), var(--color-primary));
+}
+
+.timeline-item {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: var(--space-8);
+    margin-bottom: var(--space-12);
+    position: relative;
+    align-items: flex-start;
+}
+
+.timeline-item:last-child {
+    margin-bottom: 0;
+}
+
+.timeline-marker {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    z-index: 2;
+}
+
+.timeline-icon {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark));
+    border-radius: var(--radius-full);
+    display: grid;
+    place-items: center;
+    color: white;
+    font-size: 2rem;
+    box-shadow: var(--shadow-lg);
+    margin-bottom: var(--space-3);
+    transition: all var(--transition-base);
+}
+
+.timeline-item:hover .timeline-icon {
+    transform: scale(1.1);
+    box-shadow: 0 15px 35px rgba(15, 118, 110, 0.3);
+}
+
+.timeline-number {
+    position: absolute;
+    top: 0;
+    right: -12px;
+    width: 32px;
+    height: 32px;
+    background: var(--color-secondary);
+    color: white;
+    border-radius: var(--radius-full);
+    display: grid;
+    place-items: center;
+    font-weight: 800;
+    font-size: var(--text-base);
+    box-shadow: var(--shadow-lg);
+}
+
+.timeline-content {
+    background: var(--color-white);
+    border-radius: var(--radius-xl);
+    padding: var(--space-6);
+    box-shadow: var(--shadow-lg);
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    transition: all var(--transition-base);
+    margin-top: var(--space-4);
+}
+
+.timeline-item:hover .timeline-content {
+    box-shadow: var(--shadow-2xl);
+    transform: translateX(8px);
+}
+
+.timeline-content h3 {
+    color: var(--color-navy);
+    margin-top: 0;
+    margin-bottom: var(--space-2);
+}
+
+.timeline-content p {
+    margin-bottom: 0;
+}
+
+/* Success Story Cards */
+.success-story-card {
+    background: var(--color-white);
+    border-radius: var(--radius-xl);
+    padding: var(--space-6);
+    box-shadow: var(--shadow-lg);
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    transition: all var(--transition-base);
+    display: flex;
+    flex-direction: column;
+}
+
+.success-story-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-2xl);
+}
+
+.story-avatar {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, rgba(15, 118, 110, 0.1), rgba(217, 119, 6, 0.1));
+    border-radius: var(--radius-full);
+    display: grid;
+    place-items: center;
+    margin-bottom: var(--space-4);
+    font-size: 2rem;
+    color: var(--color-primary);
+}
+
+.story-content {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.story-content h3 {
+    color: var(--color-navy);
+    margin-top: 0;
+    margin-bottom: var(--space-1);
+}
+
+.story-meta {
+    color: var(--color-slate);
+    font-size: var(--text-sm);
+    margin-bottom: var(--space-3);
+}
+
+.story-meta strong {
+    color: var(--color-secondary);
+    font-weight: 700;
+}
+
+.story-quote {
+    color: var(--color-slate);
+    font-style: italic;
+    margin-bottom: var(--space-4);
+    flex-grow: 1;
+    border-left: 4px solid var(--color-secondary);
+    padding-left: var(--space-4);
+}
+
+.story-rating {
+    display: flex;
+    gap: var(--space-1);
+    color: #fbbf24;
+}
+
+.story-rating i {
+    font-size: 0.9rem;
+}
+
+/* Training Cards */
+.training-card {
+    background: var(--color-white);
+    border-radius: var(--radius-xl);
+    padding: var(--space-6);
+    box-shadow: var(--shadow-lg);
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    transition: all var(--transition-base);
+}
+
+.training-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-2xl);
+}
+
+.training-icon {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, rgba(15, 118, 110, 0.1), rgba(217, 119, 6, 0.1));
+    border-radius: var(--radius-xl);
+    display: grid;
+    place-items: center;
+    margin-bottom: var(--space-4);
+    font-size: 2rem;
+    color: var(--color-primary);
+    transition: all var(--transition-base);
+}
+
+.training-card:hover .training-icon {
+    background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark));
+    color: white;
+    transform: scale(1.15);
+}
+
+.training-card h3 {
+    color: var(--color-navy);
+    margin-bottom: var(--space-2);
+}
+
+.training-card p {
+    color: var(--color-slate);
+    margin-bottom: 0;
+}
+
+/* Benefit Cards */
+.benefit-card {
+    background: var(--color-white);
+    border-radius: var(--radius-xl);
+    padding: var(--space-6);
+    box-shadow: var(--shadow-lg);
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    transition: all var(--transition-base);
+}
+
+.benefit-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-2xl);
+}
+
+.benefit-card h3 {
+    color: var(--color-navy);
+    margin-bottom: var(--space-1);
+    font-size: var(--text-xl);
+}
+
+.benefit-card p {
+    color: var(--color-slate);
+    margin-bottom: 0;
+}
+
+/* Placement Officer Card */
+.placement-officer-card {
+    background: linear-gradient(135deg, rgba(15, 118, 110, 0.08), rgba(217, 119, 6, 0.08));
+    border-radius: var(--radius-2xl);
+    padding: var(--space-8);
+    border: 2px solid rgba(15, 118, 110, 0.15);
+    box-shadow: var(--shadow-lg);
+}
+
+.placement-officer-card h3 {
+    color: var(--color-navy);
+    margin-bottom: var(--space-1);
+}
+
+.placement-officer-card p {
+    color: var(--color-slate);
+}
+
+/* Responsive Timeline */
+@media (max-width: 768px) {
+    .placement-timeline::before {
+        left: 40px;
+        top: 40px;
+        right: auto;
+        width: 3px;
+        height: auto;
+    }
+    
+    .timeline-item {
+        grid-template-columns: auto 1fr;
+        gap: var(--space-4);
+    }
+    
+    .stat-number {
+        font-size: var(--text-3xl);
+    }
+}

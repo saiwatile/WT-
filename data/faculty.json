@@ -1,0 +1,180 @@
+{
+  "faculty": [
+    {
+      "id": 1,
+      "name": "Mr. Ashish V. Mahalle",
+      "department": "Computer Engineering",
+      "designation": "Assistant Professor",
+      "qualification": "Ph.D. (Pursuing) Computer Science and Engineering",
+      "experience": "12+ Years",
+      "specialization": "M.E. CSE",
+      "email": "mahalle.ashish12@gmail.com",
+      "image": "assets/faculty/computer/ashish-mahalle.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Ms Rashmi Thakre",
+    "department": "Computer Engineering",
+    "designation": "Assistant Professor",
+    "qualification": "M.Tech CSE",
+    "experience": "2 Years",
+    "specialization": "Machine Learning",
+    "email": "rashmithakre09@gmail.com",
+    "image": "assets/faculty/computer/rashmi-thakre.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Ms S S Khirade",
+    "department": "Computer Engineering",
+    "designation": "Assistant Professor",
+    "qualification": "M.Tech CSE",
+    "experience": "3 Years",
+    "specialization": "N/A",
+    "email": "shardaskhirade@gmail.com",
+    "image": "assets/faculty/computer/ss-khirade.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Ms. Prajakta K. Khodake",
+    "department": "Computer Engineering",
+    "designation": "Assistant Professor",
+    "qualification": "M.E.",
+    "experience": "5+ Years",
+    "specialization": "M.E. CSE",
+    "email": "khodkeprajakta@gmail.com",
+    "image": "assets/faculty/computer/prajakta-khodake.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Ms. Divya Pogaku",
+    "department": "Computer Engineering",
+    "designation": "Assistant Professor",
+    "qualification": "N/A",
+    "experience": "N/A",
+    "specialization": "N/A",
+    "email": "N/A",
+    "image": "assets/faculty/computer/divya-pogaku.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Mr. Vrushabh R. Thote",
+    "department": "Computer Engineering",
+    "designation": "Assistant Professor",
+    "qualification": "M.Sc. Computer Science",
+    "experience": "N/A",
+    "specialization": "M.Sc. Comp",
+    "email": "vrushabththote038@gmail.com",
+    "image": "assets/faculty/computer/vrushabh-thote.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Prof. Nikunj H. Raja",
+    "department": "Computer Engineering",
+    "designation": "Assistant Professor",
+    "qualification": "M.Sc. (Computer Science)",
+    "experience": "9 Months",
+    "specialization": "MCA",
+    "email": "nikunjraja26@gmail.com",
+    "image": "assets/faculty/computer/nikunj-raja.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Prof. Sarika R. Sulke",
+    "department": "Computer Engineering",
+    "designation": "Assistant Professor",
+    "qualification": "M.Sc. Computer Science",
+    "experience": "15+ Years",
+    "specialization": "Computer Languages",
+    "email": "sarikasulke78@gmail.com",
+    "image": "assets/faculty/computer/sarika-sulke.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Prof. Mrs. Snehal V. Borade",
+    "department": "Computer Engineering",
+    "designation": "Assistant Professor",
+    "qualification": "M.E. (Computer Science & Engineering), B.E. (I.T)",
+    "experience": "2.5 Years",
+    "specialization": "Web Development, Database",
+    "email": "snehalborade641@gmail.com",
+    "image": "assets/faculty/computer/snehal-borade.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Prof. Aakansha R. Shukla",
+    "department": "Computer Engineering",
+    "designation": "Assistant Professor",
+    "qualification": "M.E. (Computer Science & Engineering), B.E. (Computer Science & Engineering)",
+    "experience": "3 Years",
+    "specialization": "Database",
+    "email": "aakanshashukla2011@gmail.com",
+    "image": "assets/faculty/computer/aakansha-shukla.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Prof. Sunil P. Chinte",
+    "department": "Computer Engineering",
+    "designation": "Assistant Professor",
+    "qualification": "B.E., M.E. (Computer Science)",
+    "experience": "14 Years",
+    "specialization": "Computer Languages, Network Security, Blockchain, Software Engineering",
+    "email": "sunilchinte78@gmail.com",
+    "image": "assets/faculty/computer/sunil-chinte.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Prof. Chanchal A. Kshirsagar",
+    "department": "Computer Engineering",
+    "designation": "Assistant Professor",
+    "qualification": "Pursuing Ph.D., M.E. (Digital Electronic)",
+    "experience": "10 Years",
+    "specialization": "Embedded Systems, AI",
+    "email": "chanchal.kshirsagar@gmail.com",
+    "image": "assets/faculty/computer/chanchal-kshirsagar.jpg"
+  },
+  {
+    "id": 13,
+    "name": "Dr. Vaishnavi J. Deshmukh",
+    "department": "Computer Engineering",
+    "designation": "Assistant Professor",
+    "qualification": "Ph.D., M.E. (Computer Science & Engineering), B.E. (Computer Science & Engineering)",
+    "experience": "10 Years",
+    "specialization": "Machine Learning, Data Science",
+    "email": "deshmukhvaishnavi572@gmail.com",
+    "image": "assets/faculty/computer/vaishnavi-deshmukh.jpg"
+  },
+  {
+    "id": 14,
+    "name": "Dr. Parag D. Thakare",
+    "department": "Computer Engineering",
+    "designation": "HOD, Department of Computer Engineering",
+    "qualification": "Ph.D., M.E. (Computer Science & Engineering), B.E. (Computer Science & Engineering)",
+    "experience": "17+ Years",
+    "specialization": "N/A",
+    "email": "paragthakare2003@yahoo.in",
+    "image": "assets/faculty/computer/parag-thakare.jpg"
+  },
+  {
+    "id": 15,
+    "name": "Prof. Aarti R. Rathod",
+    "department": "Computer Engineering",
+    "designation": "Assistant Professor",
+    "qualification": "MCA",
+    "experience": "1 Year",
+    "specialization": "Programming Skills",
+    "email": "aartirathod2015@gmail.com",
+    "image": "assets/faculty/computer/aarti-rathod.jpg"
+  },
+  {
+    "id": 16,
+    "name": "Prof. Aarti R. Jaiswal",
+    "department": "Computer Engineering",
+    "designation": "Assistant Professor",
+    "qualification": "Msc. Computer Science",
+    "experience": "4 Years",
+    "specialization": "Data Structure, Operating System",
+    "email": "jaiswalaarti8381@gmail.com",
+    "image": "assets/faculty/computer/aarti-jaiswal.jpg"
+  }
+]
+}
