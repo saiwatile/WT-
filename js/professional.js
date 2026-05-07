@@ -514,13 +514,17 @@
                 
                 const data = await response.json();
                 console.log('🔷 FacultyManager: Raw JSON received:', data);
+                console.log('🔷 FacultyManager: Faculty array exists:', !!data.faculty);
+                console.log('🔷 FacultyManager: Faculty array length:', data.faculty ? data.faculty.length : 0);
                 
                 this.allFaculty = data.faculty || [];
                 console.log(`🔷 FacultyManager: Loaded ${this.allFaculty.length} faculty members`);
                 console.log('🔷 FacultyManager: Faculty sample:', this.allFaculty[0]);
+                console.log('🔷 FacultyManager: All faculty:', this.allFaculty);
                 
                 // Set filteredFaculty for subsequent filtering operations
                 this.filteredFaculty = [...this.allFaculty];
+                console.log('🔷 FacultyManager: Filtered faculty set to:', this.filteredFaculty.length);
                 
                 // Initial render of all faculty, bypassing filters for the first display
                 this.renderFaculty();
@@ -562,7 +566,7 @@
             this.filteredFaculty = this.allFaculty.filter(faculty => {
                 const matchesSearch = !searchTerm || 
                     faculty.name.toLowerCase().includes(searchTerm) ||
-                    (faculty.qualifications && faculty.qualifications.some(q => q.toLowerCase().includes(searchTerm))) || // Added qualification search
+                    (faculty.qualification && faculty.qualification.toLowerCase().includes(searchTerm)) ||
                     faculty.specialization.toLowerCase().includes(searchTerm) ||
                     faculty.designation.toLowerCase().includes(searchTerm);
                 
@@ -589,24 +593,29 @@
         },
         
         renderFaculty(facultyListToRender = this.filteredFaculty) { // Use filteredFaculty by default
-            console.log(`🔷 FacultyManager: Rendering ${this.filteredFaculty.length} faculty members...`);
+            console.log(`🔷 FacultyManager: Rendering ${facultyListToRender.length} faculty members...`);
+            console.log('🔷 FacultyManager: Faculty list to render:', facultyListToRender);
             
-            if (this.filteredFaculty.length === 0) {
+            if (facultyListToRender.length === 0) {
                 console.warn('⚠️ FacultyManager: No faculty to render, showing empty state');
                 this.showEmptyState('No faculty members found matching your criteria');
                 return;
             }
-            this.noMessageEl.style.display = 'none'; // Ensure empty state message is hidden
+            
+            if (this.noMessageEl) {
+                this.noMessageEl.style.display = 'none'; // Ensure empty state message is hidden
+            }
+            
             this.facultyGrid.innerHTML = facultyListToRender.map(faculty => this.createFacultyCard(faculty)).join('');
-            this.noMessageEl.style.display = 'none';
             console.log('✅ FacultyManager: Faculty cards rendered successfully');
+            console.log('✅ FacultyManager: Cards in DOM:', this.facultyGrid.children.length);
         },
         
         createFacultyCard(faculty) {
             return `
                 <div class="faculty-card" data-animate="fade-in">
                     <div class="faculty-avatar">
-                        ${faculty.image ? `<img src="${faculty.image}" alt="${faculty.name}" class="faculty-image">` : `<i class="fa-solid fa-user-tie faculty-avatar-placeholder"></i>`}
+                        ${faculty.image ? `<img src="${faculty.image}" alt="${faculty.name}" class="faculty-image" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\\'fa-solid fa-user-tie faculty-avatar-placeholder\\'></i>';">` : `<i class="fa-solid fa-user-tie faculty-avatar-placeholder"></i>`}
                     </div>
                     <div class="faculty-info">
                         <div class="faculty-name">${faculty.name}</div>
